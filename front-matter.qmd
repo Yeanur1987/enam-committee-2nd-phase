@@ -1,0 +1,455 @@
+---
+title: "Table of Organisation and Equipment — Phase II"
+lang: en
+toc: true
+toc-location: right
+toc-depth: 2
+number-sections: false
+---
+
+<!-- Source: Enam-Committee-Phase-II-Front-Matter.pdf (12 photographed pages).
+     pdfs/enam-committee-phase-ii-front-matter.pdf
+     Transcription: headings, tables and spacing are adapted for digital reading.
+     Printed page references and period spellings are retained. -->
+
+## Cover {.unnumbered}
+
+<!-- PDF page 1; front cover. -->
+
+::: {.text-center}
+গণপ্রজাতন্ত্রী বাংলাদেশ সরকার
+
+**GOVERNMENT OF THE PEOPLE'S REPUBLIC OF BANGLADESH**
+
+**TABLE**  
+**OF**  
+**ORGANISATION AND EQUIPMENT**
+
+**PHASE II**
+
+**DEPARTMENTS/DIRECTORATES/SUBORDINATE**  
+**OFFICES**
+:::
+
+## Title page {.unnumbered}
+
+<!-- PDF page 2; title page. -->
+
+::: {.text-center}
+**GOVERNMENT OF THE PEOPLE'S REPUBLIC OF BANGLADESH**
+
+**TABLE**  
+**OF**  
+**ORGANISATION AND EQUIPMENT**
+
+**PHASE II**
+
+**DEPARTMENT/DIRECTORATES/SUBORDINATE**  
+**OFFICES**
+:::
+
+## FOREWORD {.unnumbered}
+
+<!-- PDF page 3. -->
+
+The Government in publishing the Table of Organisation and Equipment of all the Departments/Directorates and Subordinate Offices, is pleased to place on record the deep appreciation to the following officers of the Martial Law Committee for their relentless endeavour, efforts and strenuous job directly contributing to the preparation of this book which will be of immense value to the nation :
+
+**a. Martial Law Committee on Organisational set up**
+
+|  |  |
+|:---|:---|
+| (1) BA-142 Brigadier Enamul Huq Khan<br>Commander, Logistic Area,<br>Dhaka Cantonment. | Chairman |
+| (2) BSS-387 Lieutenant Colonel<br>Kh. Nurul Haque, psc<br>Adjutant General's Branch<br>Army Headquarters. | Member |
+| (3) BSS-625 Lieutenant Colonel<br>AKM Abdur Rashid, psc<br>General Staff Branch<br>(Staff Duties Directorate)<br>Army Headquarters. | Member |
+| (4) BSS-609 Major<br>ABM Ruhul Amin Siddik<br>Deputy Secretary,<br>Ministry of Establishment and Re-organisation. | Member |
+| (5) Mr. S.K. Das,<br>Deputy Secretary,<br>Ministry of Establishment and Re-organisation<br>(on LPR). | Member-Secretary. |
+
+2\. Mr. Md. Jamal Hossain, Mr. Tasiruddin Ahmed, Mr. M.A. Kabir, Mr. Md. Abdul Halim Rari, Mr. A.K.M. Delwar Hussain, Mr. M.A. Wahra and the representatives (liaison officers) of different Departments/Directorates and many other officers and staff particularly officers and staff of the Government Printing Press who worked with the Martial Law Committee beyond the scope of their normal duties also deserve recognition of their efficient services.
+
+::: {.text-end}
+<!-- Handwritten signature above printed name in original. -->
+(M. M. ZAMAN)  
+*Secretary*  
+*Cabinet Division*
+:::
+
+**DHAKA;**  
+*The 12th December, 1983.*
+
+## Cabinet Division letter {.unnumbered}
+
+<!-- PDF page 4. -->
+
+::: {.text-center}
+**GOVERNMENT OF THE PEOPLE'S REPUBLIC OF BANGLADESH**
+
+**CABINET DIVISION**
+:::
+
+No. CD/CS/10/83
+
+Dated 12-12-1983.
+
+To
+
+All Secretaries, Ministries/Divisions.
+
+All Heads of Departments/Directorates/Subordinate Offices.
+
+**SUBJECT : Table of Organisation and Equipment of Departments/Directorates and Subordinate offices (Phase-II).**
+
+**REFERENCE :**
+
+A. Chief Martial Law Administrator's Secretariat letter No. 7005/1/Civ/CMLA, dated 18 April 1982 (Annexure A)
+
+B. Chief Martial Law Administrator's Secretariat letter No. 7002/1/Civ/1, dated 12 July 1982 (Annexure B)
+
+1. The report of the Martial Law Committee on Organisational set up of the Departments/Directorates/Subordinate Offices were submitted to the Chief Martial Law Administrator as per terms of reference given to the Committee. The reports of the Committee were examined/discussed in the light of observations/comments received from the Ministries/Divisions and Heads of Departments/Directorates etc. and finalised. The reports have already been sent to the organisations concerned.
+
+2. The Table of Organisation of all the Departments/Directorates/Subordinate Offices as approved by the President is forwarded herewith for immediate implementation and record.
+
+::: {.text-end}
+By order of the President
+
+<!-- Handwritten signature above printed name in original. -->
+(M. M. ZAMAN)  
+*Secretary*  
+*Cabinet Division.*
+:::
+
+Copy to :
+
+1. All Ministers-in-charge.
+2. Principal Staff Officer to the President and Chief Martial Law Administrator.
+3. Chief of General Staff, Army HQ.
+
+## CONTENTS {.unnumbered}
+
+[Digital edition: click an organisation name to open its original scanned PDF. Printed pages 237–267 have not yet been supplied.]{.scan-note}
+
+<!-- PDF page 5; printed page iii. -->
+
+|  | PAGES. |
+|:---|---:|
+| **PRESIDENT SECRETARIATE** | |
+| *Public Division* | |
+| [National Security Intelligence](pdfs/page-001.pdf){#enam-entry-1-national-security-intelligence .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 1 |
+| *Cabinet Division* | |
+| [Bureau of Anti-Corruption](pdfs/page-002.pdf){#enam-entry-2-bureau-of-anti-corruption .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 2 |
+| **MINISTRY OF ESTABLISHMENT AND REORGANISATION** | |
+| [Government Employees Welfare Directorate](pdfs/page-003.pdf){#enam-entry-3-government-employees-welfare-directorate .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 3 |
+| [Directorate of Government Transport](pdfs/page-004-005.pdf){#enam-entry-4-directorate-of-government-transport .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 4—5 |
+| [Department of Printing, Stationery, Forms and Publications](pdfs/page-006-007.pdf){#enam-entry-6-department-of-printing-stationery-forms-and-publications .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 6—7 |
+| [Zila Administration](pdfs/page-008-009.pdf){#enam-entry-8-zila-administration .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 8—9 |
+| [Office of the General Editor, Zila Gazetteers](pdfs/page-010.pdf){#enam-entry-10-office-of-the-general-editor-zila-gazetteers .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 10 |
+| **MINISTRY OF DEFENCE** | |
+| *Defence Division* | |
+| [Directorate General of Medical Services](pdfs/page-011.pdf){#enam-entry-11-directorate-general-of-medical-services .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 11 |
+| [Directorate General of Defence Purchase](pdfs/page-012.pdf){#enam-entry-12-directorate-general-of-defence-purchase .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 12 |
+| [Survey of Bangladesh](pdfs/page-013.pdf){#enam-entry-13-survey-of-bangladesh .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 13 |
+| [Directorate of Bangladesh National Cadet Corps](pdfs/page-014.pdf){#enam-entry-14-directorate-of-bangladesh-national-cadet-corps .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 14 |
+| [Defence Science Organisation](pdfs/page-015.pdf){#enam-entry-15-defence-science-organisation .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 15 |
+| [Defence Finance Department](pdfs/page-016.pdf){#enam-entry-16-defence-finance-department .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 16 |
+| [Directorate of Military Lands and Cantonments](pdfs/page-017.pdf){#enam-entry-17-directorate-of-military-lands-and-cantonments .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 17 |
+| [Bangladesh Armed Services Board](pdfs/page-018.pdf){#enam-entry-18-bangladesh-armed-services-board .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 18 |
+| [Office of the Chief Administrative Officer](pdfs/page-019.pdf){#enam-entry-19-office-of-the-chief-administrative-officer .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 19 |
+| [Inter-Service Public Relation Directorate](pdfs/page-020.pdf){#enam-entry-20-inter-service-public-relation-directorate .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 20 |
+| [Department of Cypher](pdfs/page-021.pdf){#enam-entry-21-department-of-cypher .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 21 |
+| [Bangladesh Meteorological Department](pdfs/page-022-023.pdf){#enam-entry-22-bangladesh-meteorological-department .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 22—23 |
+| *Civil Aviation and Tourism Division* | |
+| [Civil Aviation Authority](pdfs/page-024-026.pdf){#enam-entry-24-civil-aviation-authority .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 24—26 |
+| **MINISTRY OF HOME AFFAIRS** | |
+| [Police Directorate](pdfs/page-027.pdf){#enam-entry-27-police-directorate .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 27 |
+| [Bangladesh Rifles](pdfs/page-028.pdf){#enam-entry-28-bangladesh-rifles .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 28 |
+| [Department of Ansar and Village Defence Party](pdfs/page-029.pdf){#enam-entry-29-department-of-ansar-and-village-defence-party .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 29 |
+| [Prisons Directorate](pdfs/page-030-031.pdf){#enam-entry-30-prisons-directorate .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 30—31 |
+
+::: {.text-center}
+iii
+:::
+
+<!-- PDF page 6; printed page iv. -->
+
+|  | PAGES. |
+|:---|---:|
+| [Department of Immigration andPassports](pdfs/page-032.pdf){#enam-entry-32-department-of-immigration-andpassports .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 32 |
+| [Criminal Investigation Department](pdfs/page-033.pdf){#enam-entry-33-criminal-investigation-department .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 33 |
+| [Departmnt of Fire Service and Civil Defence](pdfs/page-034-035.pdf){#enam-entry-34-departmnt-of-fire-service-and-civil-defence .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 34—35 |
+| [Police Hospital, Dhaka](pdfs/page-036.pdf){#enam-entry-36-police-hospital-dhaka .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 36 |
+| [Special Branch](pdfs/page-037.pdf){#enam-entry-37-special-branch .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 37 |
+| [Police Training Institutes](pdfs/page-038-039.pdf){#enam-entry-38-police-training-institutes .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 38—39 |
+| [Police Telecommunication](pdfs/page-040.pdf){#enam-entry-40-police-telecommunication .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 40 |
+| [Chittagong Metropolitan Police](pdfs/page-041.pdf){#enam-entry-41-chittagong-metropolitan-police .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 41 |
+| [Armed Police Battalion](pdfs/page-042-043.pdf){#enam-entry-42-armed-police-battalion .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 42—43 |
+| [Railway Police](pdfs/page-044.pdf){#enam-entry-44-railway-police .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 44 |
+| [Office of the Chief Metropolitan Magistrate, Dhaka](pdfs/page-045.pdf){#enam-entry-45-office-of-the-chief-metropolitan-magistrate-dhaka .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 45 |
+| [Dhaka Metropolitan Police](pdfs/page-046-047.pdf){#enam-entry-46-dhaka-metropolitan-police .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 46—47 |
+| [Office of the Chief Metropolitan Magistrate, Chittagong](pdfs/page-048.pdf){#enam-entry-48-office-of-the-chief-metropolitan-magistrate-chittagong .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 48 |
+| **MINISTRY OF FOREIGN AFFAIRS** | |
+| [Bangladesh Diplomatic Missions Abroad](pdfs/page-049-051.pdf){#enam-entry-49-bangladesh-diplomatic-missions-abroad .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 49—51 |
+| [Foreign Affairs Training Institute](pdfs/page-052.pdf){#enam-entry-52-foreign-affairs-training-institute .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 52 |
+| [State Guest Houses (Meghna, Padma and Old Ganabhaban)](pdfs/page-053.pdf){#enam-entry-53-state-guest-houses-meghna-padma-and-old-ganabhaban .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 53 |
+| **MINISTRY OF FINANCE AND PLANNING** | |
+| *Finance Division* | |
+| [Office of the Accountant General (Civil)](pdfs/page-054-055.pdf){#enam-entry-54-office-of-the-accountant-general-civil .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 54—55 |
+| [Office of the Accountant General (Works, Water and Power)](pdfs/page-056-057.pdf){#enam-entry-56-office-of-the-accountant-general-works-water-and-power .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 56—57 |
+| [Office of the Director, Commercial Audit](pdfs/page-058-059.pdf){#enam-entry-58-office-of-the-director-commercial-audit .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 58—59 |
+| [Office of the Director, Railway Audit](pdfs/page-060.pdf){#enam-entry-60-office-of-the-director-railway-audit .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 60 |
+| [Office of the Director, Local and Revenue Audit](pdfs/page-061.pdf){#enam-entry-61-office-of-the-director-local-and-revenue-audit .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 61 |
+| [Office of the Accountant General P. T. & T, Bangladesh, Dhaka](pdfs/page-062.pdf){#enam-entry-62-office-of-the-accountant-general-p-t-t-bangladesh-dhaka .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 62 |
+| [Directorate of Audit (Defence Services)](pdfs/page-063.pdf){#enam-entry-63-directorate-of-audit-defence-services .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 63 |
+| [Office of the Director, Audit and Accounts Training Academy](pdfs/page-064.pdf){#enam-entry-64-office-of-the-director-audit-and-accounts-training-academy .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 64 |
+| [Directorate of Audit, Foreign Aided Projects](pdfs/page-065.pdf){#enam-entry-65-directorate-of-audit-foreign-aided-projects .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 65 |
+| [Office of the Additional Accountant General, Foreign Affairs](pdfs/page-066.pdf){#enam-entry-66-office-of-the-additional-accountant-general-foreign-affairs .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 66 |
+| [Office of the Director, Mission and United Nations Audit, Dhaka](pdfs/page-067.pdf){#enam-entry-67-office-of-the-director-mission-and-united-nations-audit-dhaka .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 67 |
+
+::: {.text-center}
+iv
+:::
+
+<!-- PDF page 7; printed page v. -->
+
+|  | PAGES. |
+|:---|---:|
+| *Internal Resources Division* | |
+| [Department of National Savings](pdfs/page-068.pdf){#enam-entry-68-department-of-national-savings .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 68 |
+| [Office of the Income Tax Appellate Tribunal](pdfs/page-069.pdf){#enam-entry-69-office-of-the-income-tax-appellate-tribunal .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 69 |
+| [Collectorate of Customs (CustomsHouse), Dhaka](pdfs/page-070.pdf){#enam-entry-70-collectorate-of-customs-customshouse-dhaka .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 70 |
+| [Collectorate of Customs, (Customs House), Chittagong](pdfs/page-071.pdf){#enam-entry-71-collectorate-of-customs-customs-house-chittagong .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 71 |
+| [Collectorate of Customs and Excise, Dhaka](pdfs/page-072.pdf){#enam-entry-72-collectorate-of-customs-and-excise-dhaka .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 72 |
+| [Collectorate of Customs and Excise, Chittagong](pdfs/page-073.pdf){#enam-entry-73-collectorate-of-customs-and-excise-chittagong .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 73 |
+| [Collectorate of Customs and Excise, Khulna](pdfs/page-074.pdf){#enam-entry-74-collectorate-of-customs-and-excise-khulna .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 74 |
+| [Collectorate of Customs and Excise (Appeal), Dhaka](pdfs/page-075.pdf){#enam-entry-75-collectorate-of-customs-and-excise-appeal-dhaka .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 75 |
+| [Collectorate of Customs and Excise (Appeal), Chittagong](pdfs/page-076.pdf){#enam-entry-76-collectorate-of-customs-and-excise-appeal-chittagong .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 76 |
+| [Directorate of Customs, Intelligence and Investigation](pdfs/page-077.pdf){#enam-entry-77-directorate-of-customs-intelligence-and-investigation .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 77 |
+| [Department of Taxes, Intelligence and Investigation, Dhaka](pdfs/page-078.pdf){#enam-entry-78-department-of-taxes-intelligence-and-investigation-dhaka .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 78 |
+| [Directorate of Inspection and Training (Taxes)](pdfs/page-079.pdf){#enam-entry-79-directorate-of-inspection-and-training-taxes .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 79 |
+| [Office of the Controller of Customs Valuation, Chittagong](pdfs/page-080.pdf){#enam-entry-80-office-of-the-controller-of-customs-valuation-chittagong .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 80 |
+| [Directorate of Complaints (Investigations), Chittagong](pdfs/page-081.pdf){#enam-entry-81-directorate-of-complaints-investigations-chittagong .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 81 |
+| [Directorate of Inspection and Training (Customs and Excise)](pdfs/page-082.pdf){#enam-entry-82-directorate-of-inspection-and-training-customs-and-excise .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 82 |
+| [Department of Narcotics and Liquor](pdfs/page-083.pdf){#enam-entry-83-department-of-narcotics-and-liquor .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 83 |
+| [Office of the Commissioner of Taxes, North Zone, Dhaka](pdfs/page-084.pdf){#enam-entry-84-office-of-the-commissioner-of-taxes-north-zone-dhaka .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 84 |
+| [Office of the Commissioner of Taxes, South Zone, Dhaka](pdfs/page-085.pdf){#enam-entry-85-office-of-the-commissioner-of-taxes-south-zone-dhaka .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 85 |
+| [Office of the Commissioner of Taxes, East Zone, Dhaka](pdfs/page-086.pdf){#enam-entry-86-office-of-the-commissioner-of-taxes-east-zone-dhaka .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 86 |
+| [Office of the Commissioner of Taxes, West Zone, Dhaka](pdfs/page-087.pdf){#enam-entry-87-office-of-the-commissioner-of-taxes-west-zone-dhaka .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 87 |
+| [Office of the Commissioner of Taxes, North Zone, Chittagong](pdfs/page-088.pdf){#enam-entry-88-office-of-the-commissioner-of-taxes-north-zone-chittagong .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 88 |
+| [Office of the Commissioner of Taxes, South Zone, Chittagong](pdfs/page-089.pdf){#enam-entry-89-office-of-the-commissioner-of-taxes-south-zone-chittagong .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 89 |
+| [Office of the Commissioner of Taxes, Khulna Zone](pdfs/page-090.pdf){#enam-entry-90-office-of-the-commissioner-of-taxes-khulna-zone .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 90 |
+| [Office of the Commissioner of Taxes, Rajshahi Zone](pdfs/page-091.pdf){#enam-entry-91-office-of-the-commissioner-of-taxes-rajshahi-zone .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 91 |
+| *Statistics Division* | |
+| [Bangladesh Bureau of Statistics](pdfs/page-092-093.pdf){#enam-entry-92-bangladesh-bureau-of-statistics .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 92—93 |
+| **MINISTRY OF AGRICULTURE** | |
+| *Agriculture and Forest Division* | |
+| [Department of Agricultural Extension, Dhaka](pdfs/page-094-095.pdf){#enam-entry-94-department-of-agricultural-extension-dhaka .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 94—95 |
+| [Department of Agricultural Marketing](pdfs/page-096.pdf){#enam-entry-96-department-of-agricultural-marketing .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 96 |
+| [Department of Soil Survey](pdfs/page-097.pdf){#enam-entry-97-department-of-soil-survey .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 97 |
+| [Agriculture Information Service](pdfs/page-098-099.pdf){#enam-entry-98-agriculture-information-service .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 98—99 |
+| [Forest Department](pdfs/page-100.pdf){#enam-entry-100-forest-department .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 100 |
+
+::: {.text-center}
+v
+:::
+
+<!-- PDF page 8; printed page vi. -->
+
+|  | PAGES. |
+|:---|---:|
+| [Bangladesh Agricultural Institute (College)](pdfs/page-101.pdf){#enam-entry-101-bangladesh-agricultural-institute-college .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 101 |
+| *Fisheries and Livestock Division* | |
+| [Department of Fisheries](pdfs/page-102-103.pdf){#enam-entry-102-department-of-fisheries .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 102—103 |
+| [Department of Livestock Services](pdfs/page-104-105.pdf){#enam-entry-104-department-of-livestock-services .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 104—105 |
+| **MINISTRY OF FOOD** | |
+| *Food Division* | |
+| [Directorate General of Food](pdfs/page-106-109.pdf){#enam-entry-106-directorate-general-of-food .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 106—109 |
+| *Relief and Rehabilitation Division* | |
+| [Directorate General of Relief and Rehabilitation](pdfs/page-110.pdf){#enam-entry-110-directorate-general-of-relief-and-rehabilitation .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 110 |
+| **MINISTRY OF COMMUNICATION** | |
+| *Roads and Road Transport Division* | |
+| [Directorate of Road Transport Maintenance](pdfs/page-111.pdf){#enam-entry-111-directorate-of-road-transport-maintenance .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 111 |
+| [Roads and Highways Department](pdfs/page-112-114.pdf){#enam-entry-112-roads-and-highways-department .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 112—114 |
+| *Railway Division* | |
+| [Department of Railway Inspection](pdfs/page-115.pdf){#enam-entry-115-department-of-railway-inspection .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 115 |
+| [Bangladesh Railway, East Zone](pdfs/page-116-121.pdf){#enam-entry-116-bangladesh-railway-east-zone .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 116—121 |
+| [Bangladesh Railway, West Zone](pdfs/page-122-125.pdf){#enam-entry-122-bangladesh-railway-west-zone .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 122—125 |
+| [Bangladesh Railway Recruitment Bureau](pdfs/page-126.pdf){#enam-entry-126-bangladesh-railway-recruitment-bureau .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 126 |
+| [Transport Coordination Committee](pdfs/page-127.pdf){#enam-entry-127-transport-coordination-committee .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 127 |
+| [Office of the Chief Controller of Stores](pdfs/page-128.pdf){#enam-entry-128-office-of-the-chief-controller-of-stores .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 128 |
+| [Planning Cell](pdfs/page-129.pdf){#enam-entry-129-planning-cell .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 129 |
+| [Bangladesh Railway Training Academy](pdfs/page-130.pdf){#enam-entry-130-bangladesh-railway-training-academy .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 130 |
+| *Ports, Shipping and IWT Division* | |
+| [Department of Shipping](pdfs/page-131.pdf){#enam-entry-131-department-of-shipping .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 131 |
+| [Mercantile Marine Department](pdfs/page-132.pdf){#enam-entry-132-mercantile-marine-department .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 132 |
+| [Marine Academy](pdfs/page-133.pdf){#enam-entry-133-marine-academy .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 133 |
+| [Government Shipping Office](pdfs/page-134.pdf){#enam-entry-134-government-shipping-office .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 134 |
+| [Inspectorate of Inland Ships](pdfs/page-135.pdf){#enam-entry-135-inspectorate-of-inland-ships .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 135 |
+| [Seamen's Training School](pdfs/page-135.pdf){#enam-entry-135-seamen-s-training-school .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 135 |
+
+::: {.text-center}
+vi
+:::
+
+<!-- PDF page 9; printed page vii. -->
+
+|  | PAGES |
+|:---|---:|
+| *Posts and Tele-communication Division* | |
+| [Directorate General, Bangladesh Post Office](pdfs/page-136-139.pdf){#enam-entry-136-directorate-general-bangladesh-post-office .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 136—139 |
+| [Bangladesh T & T Board](pdfs/page-140-145.pdf){#enam-entry-140-bangladesh-t-t-board .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 140—145 |
+| **MINISTRY OF LOCAL GOVERNMENT, RURAL DEVELOPMENT AND CO-OPERATIVES.** | |
+| *Local Government Division* | |
+| [Department of Public Health Engineering](pdfs/page-146.pdf){#enam-entry-146-department-of-public-health-engineering .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 146 |
+| [Environment Pollution Control](pdfs/page-147.pdf){#enam-entry-147-environment-pollution-control .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 147 |
+| *Rural Development and Co-operatives Division* | |
+| [Department of Co-operatives](pdfs/page-148.pdf){#enam-entry-148-department-of-co-operatives .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 148 |
+| *Religious Affairs Division* | |
+| [Port Hajj Office, Chittagong](pdfs/page-149.pdf){#enam-entry-149-port-hajj-office-chittagong .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 149 |
+| [Hajj Wing, Jeddah](pdfs/page-149.pdf){#enam-entry-149-hajj-wing-jeddah .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 149 |
+| **MINISTRY OF LAW AND LAND REFORMS** | |
+| *Law and Parliamentary Affairs Division* | |
+| [Registration Directorate](pdfs/page-150.pdf){#enam-entry-150-registration-directorate .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 150 |
+| [Judges Court of Bangladesh](pdfs/page-151.pdf){#enam-entry-151-judges-court-of-bangladesh .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 151 |
+| [Office of the Official Receiver and Official Trustee, Supreme Court](pdfs/page-152.pdf){#enam-entry-152-office-of-the-official-receiver-and-official-trustee-supreme-court .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 152 |
+| [Appellate Tribunals, Dhaka and Chittagong](pdfs/page-152.pdf){#enam-entry-152-appellate-tribunals-dhaka-and-chittagong .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 152 |
+| [Administrative Appellate Tribunal](pdfs/page-153.pdf){#enam-entry-153-administrative-appellate-tribunal .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 153 |
+| [Administrative Tribunal, Dhaka](pdfs/page-153.pdf){#enam-entry-153-administrative-tribunal-dhaka .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 153 |
+| *Land Administration and Land Reforms Division* | |
+| [Directorate of Land Records and Surveys](pdfs/page-154.pdf){#enam-entry-154-directorate-of-land-records-and-surveys .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 154 |
+| [Board of Land Administration](pdfs/page-155.pdf){#enam-entry-155-board-of-land-administration .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 155 |
+| [Office of the Controller of Accounts (Revenue)](pdfs/page-156.pdf){#enam-entry-156-office-of-the-controller-of-accounts-revenue .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 156 |
+| **MINISTRY OF ENERGY AND MINERAL RESOURCES** | |
+| *Energy Division* | |
+| [Office of the Electrical Adviser and Chief Electric Inspector](pdfs/page-157.pdf){#enam-entry-157-office-of-the-electrical-adviser-and-chief-electric-inspector .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 157 |
+| *Petroleum and Mineral Resources Division* | |
+| [Geological Survey of Bangladesh](pdfs/page-158-159.pdf){#enam-entry-158-geological-survey-of-bangladesh .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 158—159 |
+| [Bureau of Mineral Development](pdfs/page-160.pdf){#enam-entry-160-bureau-of-mineral-development .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 160 |
+| [Department of Explosives](pdfs/page-161.pdf){#enam-entry-161-department-of-explosives .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 161 |
+| **MINISTRY OF INDUSTRIES AND COMMERCE** | |
+| *Commerce Division* | |
+| [Department of Supply and Inspection](pdfs/page-162-163.pdf){#enam-entry-162-department-of-supply-and-inspection .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 162—163 |
+| [Office of the Chief Controller of Imports and Exports](pdfs/page-164.pdf){#enam-entry-164-office-of-the-chief-controller-of-imports-and-exports .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 164 |
+
+::: {.text-center}
+vii
+:::
+
+<!-- PDF page 10; printed page viii. -->
+
+|  | PAGES |
+|:---|---:|
+| [Directorate of Coal](pdfs/page-165.pdf){#enam-entry-165-directorate-of-coal .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 165 |
+| [Department of Agricultural Marketing and Grading](pdfs/page-165.pdf){#enam-entry-165-department-of-agricultural-marketing-and-grading .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 165 |
+| [The Patent Office](pdfs/page-166.pdf){#enam-entry-166-the-patent-office .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 166 |
+| [Department of Insurance](pdfs/page-167.pdf){#enam-entry-167-department-of-insurance .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 167 |
+| [Directorate of Prices and Market Intelligence](pdfs/page-168.pdf){#enam-entry-168-directorate-of-prices-and-market-intelligence .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 168 |
+| [Registrar of Joint Stock Companies and Firms](pdfs/page-169.pdf){#enam-entry-169-registrar-of-joint-stock-companies-and-firms .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 169 |
+| [Office of the Registrar of Trade Marks](pdfs/page-169.pdf){#enam-entry-169-office-of-the-registrar-of-trade-marks .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 169 |
+| [Department of Special Properties](pdfs/page-170.pdf){#enam-entry-170-department-of-special-properties .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 170 |
+| *Industries Division* | |
+| [Department of Textiles](pdfs/page-171.pdf){#enam-entry-171-department-of-textiles .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 171 |
+| [Department of Industries](pdfs/page-172-173.pdf){#enam-entry-172-department-of-industries .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 172—173 |
+| [Office of the Chief Inspector of Boilers](pdfs/page-174.pdf){#enam-entry-174-office-of-the-chief-inspector-of-boilers .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 174 |
+| [Central Testing Laboratories](pdfs/page-175.pdf){#enam-entry-175-central-testing-laboratories .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 175 |
+| *Jute Division* | |
+| [Directorate of Jute](pdfs/page-176.pdf){#enam-entry-176-directorate-of-jute .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 176 |
+| [Directorate for Inspection for Jute Goods](pdfs/page-177.pdf){#enam-entry-177-directorate-for-inspection-for-jute-goods .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 177 |
+| **MINISTRY OF EDUCATION** | |
+| *Education Division* | |
+| [Directorate General of Secondary and Higher Education](pdfs/page-178-179.pdf){#enam-entry-178-directorate-general-of-secondary-and-higher-education .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 178—179 |
+| [Directorate General of Technical Education](pdfs/page-180-181.pdf){#enam-entry-180-directorate-general-of-technical-education .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 180—181 |
+| [Directorate General of Primary Education](pdfs/page-182.pdf){#enam-entry-182-directorate-general-of-primary-education .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 182 |
+| [Bangladesh Bureau of Educational Information and Statistics](pdfs/page-183.pdf){#enam-entry-183-bangladesh-bureau-of-educational-information-and-statistics .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 183 |
+| [Directorate of Inspection and Audit](pdfs/page-184.pdf){#enam-entry-184-directorate-of-inspection-and-audit .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 184 |
+| [National Institute of Educational Administration, Extension and Research (NIEAER)](pdfs/page-185.pdf){#enam-entry-185-national-institute-of-educational-administration-extension-and-research-nieaer .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 185 |
+| *Sports and Culture Division* | |
+| [Directorate of Archaeology and Museums](pdfs/page-186-187.pdf){#enam-entry-186-directorate-of-archaeology-and-museums .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 186—187 |
+| [Directorate of Archives and Libraries](pdfs/page-188.pdf){#enam-entry-188-directorate-of-archives-and-libraries .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 188 |
+| [Directorate of Sports](pdfs/page-189.pdf){#enam-entry-189-directorate-of-sports .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 189 |
+| [Copyright Office](pdfs/page-190.pdf){#enam-entry-190-copyright-office .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 190 |
+| [Department of Public Library](pdfs/page-191.pdf){#enam-entry-191-department-of-public-library .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 191 |
+
+::: {.text-center}
+viii
+:::
+
+<!-- PDF page 11; printed page ix. -->
+
+|  | PAGES |
+|:---|---:|
+| **MINISTRY OF WORKS** | |
+| [Public Works Department](pdfs/page-192-195.pdf){#enam-entry-192-public-works-department .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 192—195 |
+| [Directorate of Housing and Settlement](pdfs/page-196.pdf){#enam-entry-196-directorate-of-housing-and-settlement .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 196 |
+| [Department of Architecture](pdfs/page-197.pdf){#enam-entry-197-department-of-architecture .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 197 |
+| [Directorate of Internal Audit](pdfs/page-198.pdf){#enam-entry-198-directorate-of-internal-audit .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 198 |
+| [Directorate of Government Accommodation](pdfs/page-199.pdf){#enam-entry-199-directorate-of-government-accommodation .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 199 |
+| [Office of the Deputy Commissioner, Settlement](pdfs/page-200.pdf){#enam-entry-200-office-of-the-deputy-commissioner-settlement .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 200 |
+| [Urban Development Directorate](pdfs/page-201.pdf){#enam-entry-201-urban-development-directorate .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 201 |
+| **MINISTRY OF INFORMATION** | |
+| [Press Information Department](pdfs/page-202.pdf){#enam-entry-202-press-information-department .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 202 |
+| [National Broadcasting Authority](pdfs/page-203-205.pdf){#enam-entry-203-national-broadcasting-authority .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 203—205 |
+| [Bangladesh Film Censor Board](pdfs/page-206.pdf){#enam-entry-206-bangladesh-film-censor-board .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 206 |
+| [Department of Mass Communication](pdfs/page-207.pdf){#enam-entry-207-department-of-mass-communication .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 207 |
+| [Department of Films and Publications](pdfs/page-208.pdf){#enam-entry-208-department-of-films-and-publications .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 208 |
+| [Bangladesh Film Archive](pdfs/page-209.pdf){#enam-entry-209-bangladesh-film-archive .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 209 |
+| **MINISTRY OF HEALTH AND POPULATION CONTROL** | |
+| [Directorate General of Health Services](pdfs/page-210-213.pdf){#enam-entry-210-directorate-general-of-health-services .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 210—213 |
+| [Institute of Post-Graduate Medicine and Research](pdfs/page-214.pdf){#enam-entry-214-institute-of-post-graduate-medicine-and-research .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 214 |
+| [Institute of Public Health](pdfs/page-215.pdf){#enam-entry-215-institute-of-public-health .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 215 |
+| [Institute of Diseases of the Chest and Hospital](pdfs/page-216.pdf){#enam-entry-216-institute-of-diseases-of-the-chest-and-hospital .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 216 |
+| [Institute of Cardiovascular Diseases](pdfs/page-217.pdf){#enam-entry-217-institute-of-cardiovascular-diseases .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 217 |
+| [Institute of Opthalmology](pdfs/page-218.pdf){#enam-entry-218-institute-of-opthalmology .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 218 |
+| [Rehabilitation Institute and Hospital for the Disabled](pdfs/page-219.pdf){#enam-entry-219-rehabilitation-institute-and-hospital-for-the-disabled .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 219 |
+| [Institute of Preventive and Social Medicine](pdfs/page-220.pdf){#enam-entry-220-institute-of-preventive-and-social-medicine .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 220 |
+| [Institute of Public Health Nutrition, Dietetics and Food Science](pdfs/page-221.pdf){#enam-entry-221-institute-of-public-health-nutrition-dietetics-and-food-science .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 221 |
+| [Directorate General of Population Control](pdfs/page-222.pdf){#enam-entry-222-directorate-general-of-population-control .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 222 |
+| **MINISTRY OF SOCIAL WELFARE AND WOMEN'S AFFAIRS** | |
+| [Department of Social Services](pdfs/page-223-227.pdf){#enam-entry-223-department-of-social-services .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 223—227 |
+| [Department of Women's Affairs](pdfs/page-228.pdf){#enam-entry-228-department-of-women-s-affairs .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 228 |
+
+::: {.text-center}
+ix
+:::
+
+<!-- PDF page 12; final contents page (no printed footer visible). -->
+
+|  | PAGES |
+|:---|---:|
+| **MINISTRY OF LABOUR AND MANPOWER** | |
+| *Labour and Manpower Division* | |
+| [Department of Labour](pdfs/page-229.pdf){#enam-entry-229-department-of-labour .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 229 |
+| [Department of Inspection for Factories and Establishments](pdfs/page-230.pdf){#enam-entry-230-department-of-inspection-for-factories-and-establishments .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 230 |
+| [Minimum Wages Board](pdfs/page-231.pdf){#enam-entry-231-minimum-wages-board .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 231 |
+| [The Labour Appellate Tribunal and the Labour Courts](pdfs/page-232.pdf){#enam-entry-232-the-labour-appellate-tribunal-and-the-labour-courts .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 232 |
+| [Directorate of Seamen and Emigration Welfare](pdfs/page-233.pdf){#enam-entry-233-directorate-of-seamen-and-emigration-welfare .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 233 |
+| [Bureau of Manpower Employment and Training](pdfs/page-234-235.pdf){#enam-entry-234-bureau-of-manpower-employment-and-training .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 234—235 |
+| *Youth Development Division* | |
+| [Department of Youth Development](pdfs/page-236.pdf){#enam-entry-236-department-of-youth-development .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 236 |
+| **ANNEXURE :** | |
+| [Chief Martial Law Administrator's Secretariat letter No. 7005/1/Civ/CMLA, dated 18 April, 1982. (Annexure-A).]{#enam-entry-237-chief-martial-law-administrator-s-secretariat-letter-no-7005-1-civ-cmla-dated-18-april-1982-annexure-a} | 237—238 [Scan unavailable]{.scan-unavailable} |
+| [Chief Martial Law Administrator's Secretariat letter No. 7002/1/ Civ/1, dated 12th July, 1982. (Annexure-B).]{#enam-entry-239-chief-martial-law-administrator-s-secretariat-letter-no-7002-1-civ-1-dated-12th-july-1982-annexure-b} | 239—240 [Scan unavailable]{.scan-unavailable} |
+| [Summary of Manpower—Departments/Directorates/Sub-ordinate Offices (Annexure-C).]{#enam-entry-241-summary-of-manpower-departments-directorates-sub-ordinate-offices-annexure-c} | 241—259 [Scan unavailable]{.scan-unavailable} |
+| [REFERENCE :]{#enam-entry-260-reference} | 260—267 [Scan unavailable]{.scan-unavailable} |
+
+## Original scans {.unnumbered #scan-access}
+
+[Complete front matter (12 scanned pages)](pdfs/enam-committee-phase-ii-front-matter.pdf){target="_blank" rel="noopener noreferrer"}
+
+### Individual front-matter scans
+
+- [Cover](pdfs/front-01-cover.pdf){target="_blank" rel="noopener noreferrer"}
+- [Title page](pdfs/front-02-title-page.pdf){target="_blank" rel="noopener noreferrer"}
+- [Foreword](pdfs/front-03-foreword.pdf){target="_blank" rel="noopener noreferrer"}
+- [Cabinet Division letter](pdfs/front-04-cabinet-division-letter.pdf){target="_blank" rel="noopener noreferrer"}
+- [Contents — iii](pdfs/front-05-contents-iii.pdf){target="_blank" rel="noopener noreferrer"}
+- [Contents — iv](pdfs/front-06-contents-iv.pdf){target="_blank" rel="noopener noreferrer"}
+- [Contents — v](pdfs/front-07-contents-v.pdf){target="_blank" rel="noopener noreferrer"}
+- [Contents — vi](pdfs/front-08-contents-vi.pdf){target="_blank" rel="noopener noreferrer"}
+- [Contents — vii](pdfs/front-09-contents-vii.pdf){target="_blank" rel="noopener noreferrer"}
+- [Contents — viii](pdfs/front-10-contents-viii.pdf){target="_blank" rel="noopener noreferrer"}
+- [Contents — ix](pdfs/front-11-contents-ix.pdf){target="_blank" rel="noopener noreferrer"}
+- [Contents — final page](pdfs/front-12-contents-final.pdf){target="_blank" rel="noopener noreferrer"}
+
+### Alternative photographs
+
+- [Page 86 — alternative scan](pdfs/page-086-copy-02.pdf){target="_blank" rel="noopener noreferrer"}
+- [Pages 92–93 — alternative scan](pdfs/page-092-093-copy-02.pdf){target="_blank" rel="noopener noreferrer"}
+- [Page 169 — alternative scan](pdfs/page-169-copy-02.pdf){target="_blank" rel="noopener noreferrer"}

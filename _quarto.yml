@@ -1,0 +1,53 @@
+project:
+  type: book
+  output-dir: docs
+  render:
+    - index.qmd
+    - front-matter.qmd
+  resources:
+    - "pdfs/**"
+
+book:
+  title: "Table of Organisation and Equipment — 2nd Phase"
+  subtitle: "Phase II — Department/Directorates/Subordinate Offices"
+  author: "Government of the People's Republic of Bangladesh"
+  date: "1983-12-12"
+  search: true
+  page-navigation: true
+
+  sidebar:
+    style: docked
+    background: light
+    collapse-level: 1
+
+  chapters:
+    - index.qmd
+    - front-matter.qmd
+    # Add the remaining chapter .qmd files here as they are created.
+
+  # appendices:
+  #   - annexure-a.qmd
+  #   - annexure-b.qmd
+  #   - annexure-c.qmd
+  #   - reference.qmd
+
+lang: en
+
+format:
+  html:
+    theme: cosmo
+    include-after-body: sidebar-contents.html
+    css: styles.css
+    mainfont: "Georgia, 'Noto Serif Bengali', serif"
+    fontsize: 18px
+    linestretch: 1.6
+    toc: true
+    toc-title: "On this page"
+    toc-location: right
+    toc-depth: 3
+    toc-expand: 2
+    number-sections: false
+    smooth-scroll: true
+    link-external-newwindow: true
+
+editor: source
