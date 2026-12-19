@@ -1,0 +1,361 @@
+---
+title: "Reference"
+number-sections: false
+---
+
+## Page 260
+
+```{=html}
+<div style="overflow-x:auto;max-width:100%">
+<table class="table table-sm table-bordered" style="min-width:520px;line-height:1.4">
+<thead>
+<tr><th scope="col"></th><th scope="col"></th><th scope="col">Volume</th><th scope="col">Part</th><th scope="col">Chapter</th></tr>
+</thead>
+<tbody>
+<tr class="table-active" style="font-weight: bold"><td></td><th scope="row" style="font-weight:inherit">PRESIDENT&#x27;S SECRETARIAT</th><td style="text-align:center">I</td><td style="text-align:center"></td><td style="text-align:center"></td></tr>
+<tr class="table-active" style="font-weight: bold"><td></td><th scope="row" style="font-weight:inherit">PUBLIC DIVISION</th><td style="text-align:center">I</td><td style="text-align:center">1</td><td style="text-align:center"></td></tr>
+<tr><td>1.</td><th scope="row" style="font-weight:inherit">National Security Intelligence</th><td style="text-align:center">II</td><td style="text-align:center">1</td><td style="text-align:center">I</td></tr>
+<tr class="table-active" style="font-weight: bold"><td></td><th scope="row" style="font-weight:inherit">CABINET DIVISION</th><td style="text-align:center">II</td><td style="text-align:center">1</td><td style="text-align:center"></td></tr>
+<tr><td>2.</td><th scope="row" style="font-weight:inherit">Bureau of Anti-Corruption</th><td style="text-align:center">II</td><td style="text-align:center">1</td><td style="text-align:center">II</td></tr>
+<tr class="table-active" style="font-weight: bold"><td></td><th scope="row" style="font-weight:inherit">MINISTRY OF ESTABLISHMENT AND REORGANISATION</th><td style="text-align:center">II</td><td style="text-align:center">2</td><td style="text-align:center"></td></tr>
+<tr><td>3.</td><th scope="row" style="font-weight:inherit">Government Employees Welfare Directorate</th><td style="text-align:center">II</td><td style="text-align:center">2</td><td style="text-align:center">II</td></tr>
+<tr><td>4.</td><th scope="row" style="font-weight:inherit">Directorate of Government Transport</th><td style="text-align:center">II</td><td style="text-align:center">2</td><td style="text-align:center">IV</td></tr>
+<tr><td>5.</td><th scope="row" style="font-weight:inherit">Department of Printing, Stationery, Forms and Publications</th><td style="text-align:center">II</td><td style="text-align:center">2</td><td style="text-align:center">VII</td></tr>
+<tr><td>6.</td><th scope="row" style="font-weight:inherit">Zila Administration</th><td colspan="3">Report of the Special Committee to Recommend the Phases of creation and set-up of New Districts.</td></tr>
+<tr><td>7.</td><th scope="row" style="font-weight:inherit">Office of the General Editor, Zila Gazetteers</th><td style="text-align:center">II</td><td style="text-align:center">2</td><td style="text-align:center">IX</td></tr>
+<tr class="table-active" style="font-weight: bold"><td></td><th scope="row" style="font-weight:inherit">MINISTRY OF DEFENCE</th><td style="text-align:center">III</td><td style="text-align:center"></td><td style="text-align:center"></td></tr>
+<tr class="table-active" style="font-weight: bold"><td></td><th scope="row" style="font-weight:inherit">DEFENCE DIVISION</th><td style="text-align:center">III</td><td style="text-align:center">1</td><td style="text-align:center"></td></tr>
+<tr><td>8.</td><th scope="row" style="font-weight:inherit">Directorate General of Medical Services</th><td style="text-align:center">III</td><td style="text-align:center">1</td><td style="text-align:center">III</td></tr>
+<tr><td>9.</td><th scope="row" style="font-weight:inherit">Directorate General of Defence Purchase</th><td style="text-align:center">III</td><td style="text-align:center">1</td><td style="text-align:center">XI</td></tr>
+<tr><td>10.</td><th scope="row" style="font-weight:inherit">Survey of Bangladesh</th><td style="text-align:center">III</td><td style="text-align:center">1</td><td style="text-align:center">VIII</td></tr>
+<tr><td>11.</td><th scope="row" style="font-weight:inherit">Directorate of Bangladesh National Cadet Corps</th><td style="text-align:center">III</td><td style="text-align:center">1</td><td style="text-align:center">X</td></tr>
+<tr><td>12.</td><th scope="row" style="font-weight:inherit">Defence Science Organisation</th><td style="text-align:center">III</td><td style="text-align:center">1</td><td style="text-align:center">VI</td></tr>
+<tr><td>13.</td><th scope="row" style="font-weight:inherit">Defence Finance Department</th><td style="text-align:center">III</td><td style="text-align:center">1</td><td style="text-align:center">XII</td></tr>
+<tr><td>14.</td><th scope="row" style="font-weight:inherit">Directorate of Military Lands and Contonments</th><td style="text-align:center">III</td><td style="text-align:center">1</td><td style="text-align:center">II</td></tr>
+<tr><td>15.</td><th scope="row" style="font-weight:inherit">Bangladesh Armed Services Board</th><td style="text-align:center">III</td><td style="text-align:center">1</td><td style="text-align:center">VII</td></tr>
+<tr><td>16.</td><th scope="row" style="font-weight:inherit">Office of the Chief Administrative Officer</th><td style="text-align:center">III</td><td style="text-align:center">1</td><td style="text-align:center">IV</td></tr>
+<tr><td>17.</td><th scope="row" style="font-weight:inherit">Inter Service Public Relation Directorate</th><td style="text-align:center">III</td><td style="text-align:center">1</td><td style="text-align:center">I</td></tr>
+<tr><td>18.</td><th scope="row" style="font-weight:inherit">Department of Cypher</th><td style="text-align:center">III</td><td style="text-align:center">1</td><td style="text-align:center">IX</td></tr>
+<tr><td>19.</td><th scope="row" style="font-weight:inherit">Bangladesh Meteorological Department</th><td style="text-align:center">III</td><td style="text-align:center">1</td><td style="text-align:center">V</td></tr>
+<tr class="table-active" style="font-weight: bold"><td></td><th scope="row" style="font-weight:inherit">CIVIL AVIATION AND TOURISM DIVISION</th><td style="text-align:center">III</td><td style="text-align:center">2</td><td style="text-align:center"></td></tr>
+<tr><td>20.</td><th scope="row" style="font-weight:inherit">Civil Aviation Authority</th><td style="text-align:center">III</td><td style="text-align:center">2</td><td style="text-align:center">I</td></tr>
+<tr class="table-active" style="font-weight: bold"><td></td><th scope="row" style="font-weight:inherit">MINISTRY OF HOME AFFAIRS</th><td style="text-align:center">IV</td><td style="text-align:center"></td><td style="text-align:center"></td></tr>
+<tr><td>21.</td><th scope="row" style="font-weight:inherit">Police Directorate (Including Field Establishments)</th><td style="text-align:center">IV</td><td style="text-align:center">..</td><td style="text-align:center">I(K)</td></tr>
+<tr><td>22.</td><th scope="row" style="font-weight:inherit">Bangladesh Rifles</th><td style="text-align:center">IV</td><td style="text-align:center">..</td><td style="text-align:center">II</td></tr>
+</tbody>
+</table>
+</div>
+```
+
+## Page 261
+
+```{=html}
+<div style="overflow-x:auto;max-width:100%">
+<table class="table table-sm table-bordered" style="min-width:520px;line-height:1.4">
+<thead>
+<tr><th scope="col"></th><th scope="col"></th><th scope="col">Volume</th><th scope="col">Part</th><th scope="col">Chapter</th></tr>
+</thead>
+<tbody>
+<tr><td>23.</td><th scope="row" style="font-weight:inherit">Department of Ansar and Village Defence Party</th><td style="text-align:center">IV</td><td style="text-align:center">..</td><td style="text-align:center">VII</td></tr>
+<tr><td>24.</td><th scope="row" style="font-weight:inherit">Prisons Directorate</th><td style="text-align:center">IV</td><td style="text-align:center">..</td><td style="text-align:center">III</td></tr>
+<tr><td>25.</td><th scope="row" style="font-weight:inherit">Department of Immigration and Passports</th><td style="text-align:center">IV</td><td style="text-align:center">..</td><td style="text-align:center">IV</td></tr>
+<tr><td>26.</td><th scope="row" style="font-weight:inherit">Criminal Investigation Department</th><td style="text-align:center">IV</td><td style="text-align:center">..</td><td style="text-align:center">I(A)</td></tr>
+<tr><td>27.</td><th scope="row" style="font-weight:inherit">Department of Fire Service and Civil Defence</th><td style="text-align:center">IV</td><td style="text-align:center">..</td><td style="text-align:center">VIII</td></tr>
+<tr><td>28.</td><th scope="row" style="font-weight:inherit">Police Hospital, Dhaka</th><td style="text-align:center">IV</td><td style="text-align:center">..</td><td style="text-align:center">I(E)</td></tr>
+<tr><td>29.</td><th scope="row" style="font-weight:inherit">Special Branch</th><td style="text-align:center">IV</td><td style="text-align:center">..</td><td style="text-align:center">I(B)</td></tr>
+<tr><td>30.</td><th scope="row" style="font-weight:inherit">Police Training Institutes</th><td style="text-align:center">IV</td><td style="text-align:center">..</td><td style="text-align:center">I(D)</td></tr>
+<tr><td>31.</td><th scope="row" style="font-weight:inherit">Police Telecommunication</th><td style="text-align:center">IV</td><td style="text-align:center">..</td><td style="text-align:center">I(C)</td></tr>
+<tr><td>32.</td><th scope="row" style="font-weight:inherit">Chittagong Metropolitan Police</th><td style="text-align:center">IV</td><td style="text-align:center">..</td><td style="text-align:center">I(H)</td></tr>
+<tr><td>33.</td><th scope="row" style="font-weight:inherit">Armed Police Battalion</th><td style="text-align:center">IV</td><td style="text-align:center">..</td><td style="text-align:center">I(F)</td></tr>
+<tr><td>34.</td><th scope="row" style="font-weight:inherit">Railway Police</th><td style="text-align:center">IV</td><td style="text-align:center">..</td><td style="text-align:center">I(J)</td></tr>
+<tr><td>35.</td><th scope="row" style="font-weight:inherit">Office of the Chief Metropolitan Magistrate, Dhaka</th><td style="text-align:center">IV</td><td style="text-align:center">..</td><td style="text-align:center">VI</td></tr>
+<tr><td>36.</td><th scope="row" style="font-weight:inherit">Dhaka Metropolitan Police</th><td style="text-align:center">IV</td><td style="text-align:center">..</td><td style="text-align:center">I(G)</td></tr>
+<tr><td>37.</td><th scope="row" style="font-weight:inherit">Office of the Chief Metropolitan Magistrate, Chittagong</th><td style="text-align:center">IV</td><td style="text-align:center">..</td><td style="text-align:center">V</td></tr>
+<tr class="table-active" style="font-weight: bold"><td></td><th scope="row" style="font-weight:inherit">MINISTRY OF FOREIGN AFFAIRS</th><td style="text-align:center">V</td><td style="text-align:center"></td><td style="text-align:center"></td></tr>
+<tr><td>38.</td><th scope="row" style="font-weight:inherit">Bangladesh Diplomatic Missions abroad</th><td style="text-align:center">V</td><td style="text-align:center">I</td><td style="text-align:center">II</td></tr>
+<tr><td>39.</td><th scope="row" style="font-weight:inherit">Foreign Affairs Training Institute</th><td style="text-align:center">V</td><td style="text-align:center">I</td><td style="text-align:center">I</td></tr>
+<tr><td>40.</td><th scope="row" style="font-weight:inherit">State Guest Houses (Meghna, Padma and Old Ganabhaban)</th><td style="text-align:center">V</td><td style="text-align:center">I</td><td style="text-align:center">III</td></tr>
+<tr class="table-active" style="font-weight: bold"><td></td><th scope="row" style="font-weight:inherit">MINISTRY OF FINANCE AND PLANNING</th><td style="text-align:center">VI</td><td style="text-align:center"></td><td style="text-align:center"></td></tr>
+<tr class="table-active" style="font-weight: bold"><td></td><th scope="row" style="font-weight:inherit">FINANCE DIVISION</th><td style="text-align:center">VI</td><td style="text-align:center">1</td><td style="text-align:center"></td></tr>
+<tr><td>41.</td><th scope="row" style="font-weight:inherit">Office of the Accountant General (Civil)</th><td style="text-align:center">VI</td><td style="text-align:center">1</td><td style="text-align:center">II</td></tr>
+<tr><td>42.</td><th scope="row" style="font-weight:inherit">Office of the Accountant General (Works, Water and Power)</th><td style="text-align:center">VI</td><td style="text-align:center">1</td><td style="text-align:center">V</td></tr>
+<tr><td>43.</td><th scope="row" style="font-weight:inherit">Office of the Director, Commercial Audit</th><td style="text-align:center">VI</td><td style="text-align:center">1</td><td style="text-align:center">III</td></tr>
+<tr><td>44.</td><th scope="row" style="font-weight:inherit">Office of the Director, Railway Audit</th><td style="text-align:center">VI</td><td style="text-align:center">1</td><td style="text-align:center">IX</td></tr>
+<tr><td>45.</td><th scope="row" style="font-weight:inherit">Office of the Director, Local and Revenue Audit</th><td style="text-align:center">VI</td><td style="text-align:center">1</td><td style="text-align:center">IV</td></tr>
+<tr><td>46.</td><th scope="row" style="font-weight:inherit">Office of the Accountant General P. T &amp; T Bangladesh, Dhaka</th><td style="text-align:center">VI</td><td style="text-align:center">1</td><td style="text-align:center">VI</td></tr>
+<tr><td>47.</td><th scope="row" style="font-weight:inherit">Directorate of Audit (Defence Services)</th><td style="text-align:center">VI</td><td style="text-align:center">1</td><td style="text-align:center">VII</td></tr>
+<tr><td>48.</td><th scope="row" style="font-weight:inherit">Office of the Director, Audit and Accounts Training Academy</th><td style="text-align:center">VI</td><td style="text-align:center">1</td><td style="text-align:center">VIII</td></tr>
+</tbody>
+</table>
+</div>
+```
+
+## Page 262
+
+```{=html}
+<div style="overflow-x:auto;max-width:100%">
+<table class="table table-sm table-bordered" style="min-width:520px;line-height:1.4">
+<thead>
+<tr><th scope="col"></th><th scope="col"></th><th scope="col">Volume</th><th scope="col">Part</th><th scope="col">Chapter</th></tr>
+</thead>
+<tbody>
+<tr><td>49.</td><th scope="row" style="font-weight:inherit">Directorate of Audit, Foreign Aided Projects</th><td style="text-align:center">VI</td><td style="text-align:center">1</td><td style="text-align:center">XI</td></tr>
+<tr><td>50.</td><th scope="row" style="font-weight:inherit">Office of the Additional Accountant General, Foreign Affairs</th><td style="text-align:center">VI</td><td style="text-align:center">1</td><td style="text-align:center">XIII</td></tr>
+<tr><td>51.</td><th scope="row" style="font-weight:inherit">Office of the Director, Mission and United Nations Audit, Dhaka</th><td style="text-align:center">VI</td><td style="text-align:center">1</td><td style="text-align:center">XVI</td></tr>
+<tr class="table-active" style="font-weight: bold"><td></td><th scope="row" style="font-weight:inherit">INTERNAL RESOURCES DIVISION</th><td style="text-align:center">VI</td><td style="text-align:center">2</td><td style="text-align:center"></td></tr>
+<tr><td>52.</td><th scope="row" style="font-weight:inherit">Department of National Savings</th><td style="text-align:center">VI</td><td style="text-align:center">2</td><td style="text-align:center">III</td></tr>
+<tr><td>53.</td><th scope="row" style="font-weight:inherit">Office of the Income Tax Appellate Tribunal</th><td style="text-align:center">VI</td><td style="text-align:center">2</td><td style="text-align:center">II</td></tr>
+<tr><td>54.</td><th scope="row" style="font-weight:inherit">Collectorate of Customs, (Customs House) Dhaka</th><td style="text-align:center">VI</td><td style="text-align:center">2</td><td style="text-align:center">V</td></tr>
+<tr><td>55.</td><th scope="row" style="font-weight:inherit">Collectorate of Customs, (Customs House,) Chittagong.</th><td style="text-align:center">VI</td><td style="text-align:center">2</td><td style="text-align:center">IV</td></tr>
+<tr><td>56.</td><th scope="row" style="font-weight:inherit">Collectorate of Customs and Excise, Dhaka</th><td style="text-align:center">VI</td><td style="text-align:center">2</td><td style="text-align:center">V</td></tr>
+<tr><td>57.</td><th scope="row" style="font-weight:inherit">Collectorate of Customs and Excise, Chittagong</th><td style="text-align:center">VI</td><td style="text-align:center">2</td><td style="text-align:center">VI</td></tr>
+<tr><td>58.</td><th scope="row" style="font-weight:inherit">Collectorate of Customs and Excise, Khulna</th><td style="text-align:center">VI</td><td style="text-align:center">2</td><td style="text-align:center">VII</td></tr>
+<tr><td>59.</td><th scope="row" style="font-weight:inherit">Collectorate of Customs and Excise (Appeal), Dhaka</th><td style="text-align:center">VI</td><td style="text-align:center">2</td><td style="text-align:center">VIII</td></tr>
+<tr><td>60.</td><th scope="row" style="font-weight:inherit">Collectorate of Customs and Excise (Appeal), Chittagong</th><td style="text-align:center">VI</td><td style="text-align:center">2</td><td style="text-align:center">IX</td></tr>
+<tr><td>61.</td><th scope="row" style="font-weight:inherit">Directorate of Customs Intelligence and Investigation</th><td style="text-align:center">VI</td><td style="text-align:center">2</td><td style="text-align:center">X</td></tr>
+<tr><td>62.</td><th scope="row" style="font-weight:inherit">Department of Taxes, Intelligence and Investigation, Dhaka</th><td style="text-align:center">VI</td><td style="text-align:center">2</td><td style="text-align:center">XX</td></tr>
+<tr><td>63.</td><th scope="row" style="font-weight:inherit">Directorate of Inspection and Training (Taxes)</th><td style="text-align:center">VI</td><td style="text-align:center">2</td><td style="text-align:center">XXI</td></tr>
+<tr><td>64.</td><th scope="row" style="font-weight:inherit">Office of the Controller of Customs Valuation, Chittagong</th><td style="text-align:center">VI</td><td style="text-align:center">2</td><td style="text-align:center">XI</td></tr>
+<tr><td>65.</td><th scope="row" style="font-weight:inherit">Directorate of Complaints (Investigations), Chittagong</th><td style="text-align:center">VI</td><td style="text-align:center">2</td><td style="text-align:center">XXII</td></tr>
+<tr><td>66.</td><th scope="row" style="font-weight:inherit">Directorate of Inspection and Training (Customs and Excise)</th><td style="text-align:center">VI</td><td style="text-align:center">2</td><td style="text-align:center">XXIII</td></tr>
+<tr><td>67.</td><th scope="row" style="font-weight:inherit">Department of Narcotics and Liquor</th><td style="text-align:center">VI</td><td style="text-align:center">2</td><td style="text-align:center">XXIV</td></tr>
+<tr><td>68.</td><th scope="row" style="font-weight:inherit">Office of the Commissioner of Taxes, North Zone, Dhaka</th><td style="text-align:center">VI</td><td style="text-align:center">2</td><td style="text-align:center">XII</td></tr>
+<tr><td>69.</td><th scope="row" style="font-weight:inherit">Office of the Commissioner of Taxes, South Zone, Dhaka</th><td style="text-align:center">VI</td><td style="text-align:center">2</td><td style="text-align:center">XIII</td></tr>
+<tr><td>70.</td><th scope="row" style="font-weight:inherit">Office of the Commissioner of Taxes, East Zone, Dhaka</th><td style="text-align:center">VI</td><td style="text-align:center">2</td><td style="text-align:center">XIV</td></tr>
+<tr><td>71.</td><th scope="row" style="font-weight:inherit">Office of the Commissioner of Taxes, West Zone, Dhaka</th><td style="text-align:center">VI</td><td style="text-align:center">2</td><td style="text-align:center">XV</td></tr>
+<tr><td>72.</td><th scope="row" style="font-weight:inherit">Office of the Commissioner of Taxes, North Zone, Chittagong</th><td style="text-align:center">VI</td><td style="text-align:center">2</td><td style="text-align:center">XVI</td></tr>
+</tbody>
+</table>
+</div>
+```
+
+## Page 263
+
+```{=html}
+<div style="overflow-x:auto;max-width:100%">
+<table class="table table-sm table-bordered" style="min-width:520px;line-height:1.4">
+<thead>
+<tr><th scope="col"></th><th scope="col"></th><th scope="col">Volume</th><th scope="col">Part</th><th scope="col">Chapter</th></tr>
+</thead>
+<tbody>
+<tr><td>73.</td><th scope="row" style="font-weight:inherit">Office of the Commissioner of Taxes, South Zone, Chittagong</th><td style="text-align:center">VI</td><td style="text-align:center">2</td><td style="text-align:center">XVII</td></tr>
+<tr><td>74.</td><th scope="row" style="font-weight:inherit">Office of the Commissioner of Taxes, Khulna Zone</th><td style="text-align:center">VI</td><td style="text-align:center">2</td><td style="text-align:center">XVIII</td></tr>
+<tr><td>75.</td><th scope="row" style="font-weight:inherit">Office of the Commissioner of Taxes, Rajshahi Zone</th><td style="text-align:center">VI</td><td style="text-align:center">2</td><td style="text-align:center">XIX</td></tr>
+<tr class="table-active" style="font-weight: bold"><td></td><th scope="row" style="font-weight:inherit">STATISTICS DIVISION</th><td style="text-align:center">VI</td><td style="text-align:center">5</td><td style="text-align:center"></td></tr>
+<tr><td>76.</td><th scope="row" style="font-weight:inherit">Bangladesh Bureau of Statistics</th><td style="text-align:center">VI</td><td style="text-align:center">5</td><td style="text-align:center">I</td></tr>
+<tr class="table-active" style="font-weight: bold"><td></td><th scope="row" style="font-weight:inherit">MINISTRY OF AGRICULTURE</th><td style="text-align:center">VII</td><td style="text-align:center"></td><td style="text-align:center"></td></tr>
+<tr class="table-active" style="font-weight: bold"><td></td><th scope="row" style="font-weight:inherit">AGRICULTURE AND FOREST DIVISION</th><td style="text-align:center">VII</td><td style="text-align:center">1</td><td style="text-align:center"></td></tr>
+<tr><td>77.</td><th scope="row" style="font-weight:inherit">Department of Agricultural Extension, Dhaka</th><td style="text-align:center">VII</td><td style="text-align:center">1</td><td style="text-align:center">I</td></tr>
+<tr><td>78.</td><th scope="row" style="font-weight:inherit">Department of Agricultural Marketing</th><td style="text-align:center">VII</td><td style="text-align:center">1</td><td style="text-align:center">II</td></tr>
+<tr><td>79.</td><th scope="row" style="font-weight:inherit">Department of Soil Survey</th><td style="text-align:center">VII</td><td style="text-align:center">1</td><td style="text-align:center">III</td></tr>
+<tr><td>80.</td><th scope="row" style="font-weight:inherit">Agriculture Information Service</th><td style="text-align:center">VII</td><td style="text-align:center">1</td><td style="text-align:center">VII</td></tr>
+<tr><td>81.</td><th scope="row" style="font-weight:inherit">Forest Department</th><td style="text-align:center">VII</td><td style="text-align:center">1</td><td style="text-align:center">VI</td></tr>
+<tr><td>82.</td><th scope="row" style="font-weight:inherit">Bangladesh Agricultural Institute (College)</th><td style="text-align:center">VII</td><td style="text-align:center">1</td><td style="text-align:center">VII</td></tr>
+<tr class="table-active" style="font-weight: bold"><td></td><th scope="row" style="font-weight:inherit">FISHERIES AND LIVESTOCK DIVISION</th><td style="text-align:center">VII</td><td style="text-align:center">2</td><td style="text-align:center"></td></tr>
+<tr><td>83.</td><th scope="row" style="font-weight:inherit">Department of Fisheries</th><td style="text-align:center">VII</td><td style="text-align:center">2</td><td style="text-align:center">I</td></tr>
+<tr><td>84.</td><th scope="row" style="font-weight:inherit">Department of Livestock Services</th><td style="text-align:center">VII</td><td style="text-align:center">2</td><td style="text-align:center">II</td></tr>
+<tr class="table-active" style="font-weight: bold"><td></td><th scope="row" style="font-weight:inherit">MINISTRY OF FOOD</th><td style="text-align:center">VIII</td><td style="text-align:center"></td><td style="text-align:center"></td></tr>
+<tr class="table-active" style="font-weight: bold"><td></td><th scope="row" style="font-weight:inherit">FOOD DIVISION</th><td style="text-align:center">VIII</td><td style="text-align:center">1</td><td style="text-align:center"></td></tr>
+<tr><td>85.</td><th scope="row" style="font-weight:inherit">Directorate General of Food</th><td style="text-align:center">VIII</td><td style="text-align:center">1</td><td style="text-align:center">I</td></tr>
+<tr class="table-active" style="font-weight: bold"><td></td><th scope="row" style="font-weight:inherit">RELIEF AND REHABILITATION DIVISION</th><td style="text-align:center">VIII</td><td style="text-align:center">2</td><td style="text-align:center"></td></tr>
+<tr><td>86.</td><th scope="row" style="font-weight:inherit">Directorate General of Relief and Rehabilitation</th><td style="text-align:center">VIII</td><td style="text-align:center">2</td><td style="text-align:center">I</td></tr>
+<tr class="table-active" style="font-weight: bold"><td></td><th scope="row" style="font-weight:inherit">MINISTRY OF COMMUNICATIONS</th><td style="text-align:center">IX</td><td style="text-align:center"></td><td style="text-align:center"></td></tr>
+<tr class="table-active" style="font-weight: bold"><td></td><th scope="row" style="font-weight:inherit">ROADS AND ROAD TRANSPORT DIVISION</th><td style="text-align:center">IX</td><td style="text-align:center">1(a)</td><td style="text-align:center"></td></tr>
+<tr><td>87.</td><th scope="row" style="font-weight:inherit">Directorate of Road Transport Maintenance</th><td style="text-align:center">IX</td><td style="text-align:center">1</td><td style="text-align:center">III</td></tr>
+<tr><td>88.</td><th scope="row" style="font-weight:inherit">Roads and Highways Department</th><td style="text-align:center">IX</td><td style="text-align:center">1(a)</td><td style="text-align:center">I</td></tr>
+<tr class="table-active" style="font-weight: bold"><td></td><th scope="row" style="font-weight:inherit">RAILWAY DIVISION</th><td style="text-align:center">IX</td><td style="text-align:center">1(b)</td><td style="text-align:center"></td></tr>
+<tr><td>89.</td><th scope="row" style="font-weight:inherit">Department of Railway Inspection</th><td style="text-align:center">IX</td><td style="text-align:center">1</td><td style="text-align:center">II</td></tr>
+<tr><td>90.</td><th scope="row" style="font-weight:inherit">Bangladesh Railway, East Zone</th><td style="text-align:center">IX</td><td style="text-align:center">1(b)</td><td style="text-align:center">II</td></tr>
+<tr><td>91.</td><th scope="row" style="font-weight:inherit">Bangladesh Railway, West Zone</th><td style="text-align:center">IX</td><td style="text-align:center">1(b)</td><td style="text-align:center">III</td></tr>
+<tr><td>92.</td><th scope="row" style="font-weight:inherit">Bangladesh Railway Recruitment Bureau</th><td style="text-align:center">IX</td><td style="text-align:center">1(B)</td><td style="text-align:center">IV</td></tr>
+<tr><td>93.</td><th scope="row" style="font-weight:inherit">Transport Co-ordination Committee</th><td style="text-align:center">IX</td><td style="text-align:center">1(B)</td><td style="text-align:center">VIII</td></tr>
+</tbody>
+</table>
+</div>
+```
+
+## Page 264
+
+```{=html}
+<div style="overflow-x:auto;max-width:100%">
+<table class="table table-sm table-bordered" style="min-width:520px;line-height:1.4">
+<thead>
+<tr><th scope="col"></th><th scope="col"></th><th scope="col">Volume</th><th scope="col">Part</th><th scope="col">Chapter</th></tr>
+</thead>
+<tbody>
+<tr><td>94.</td><th scope="row" style="font-weight:inherit">Office of the Chief Controller of Stores</th><td style="text-align:center">IX</td><td style="text-align:center">1(B)</td><td style="text-align:center">VII</td></tr>
+<tr><td>95.</td><th scope="row" style="font-weight:inherit">Planning Cell</th><td style="text-align:center">IX</td><td style="text-align:center">1(B)</td><td style="text-align:center">VI</td></tr>
+<tr><td>96.</td><th scope="row" style="font-weight:inherit">Bangladesh Railway Training Academy</th><td style="text-align:center">IX</td><td style="text-align:center">1(B)</td><td style="text-align:center">V</td></tr>
+<tr class="table-active" style="font-weight: bold"><td></td><th scope="row" style="font-weight:inherit">PORTS SHIPPING AND IWT DIVISION</th><td style="text-align:center">IX</td><td style="text-align:center">2</td><td style="text-align:center"></td></tr>
+<tr><td>97.</td><th scope="row" style="font-weight:inherit">Department of Shipping</th><td style="text-align:center">IX</td><td style="text-align:center">2</td><td style="text-align:center">I</td></tr>
+<tr><td>98.</td><th scope="row" style="font-weight:inherit">Mercantile Marine Department</th><td style="text-align:center">IX</td><td style="text-align:center">2</td><td style="text-align:center">II</td></tr>
+<tr><td>99.</td><th scope="row" style="font-weight:inherit">Marine Academy</th><td style="text-align:center">IX</td><td style="text-align:center">2</td><td style="text-align:center">III</td></tr>
+<tr><td>100.</td><th scope="row" style="font-weight:inherit">Government Shipping Office</th><td style="text-align:center">IX</td><td style="text-align:center">2</td><td style="text-align:center">IV</td></tr>
+<tr><td>101.</td><th scope="row" style="font-weight:inherit">Inspectorate of Inland Ships</th><td style="text-align:center">IX</td><td style="text-align:center">2</td><td style="text-align:center">VI</td></tr>
+<tr><td>102.</td><th scope="row" style="font-weight:inherit">Seamen&#x27;s Training School</th><td style="text-align:center">IX</td><td style="text-align:center">2</td><td style="text-align:center">V</td></tr>
+<tr class="table-active" style="font-weight: bold"><td></td><th scope="row" style="font-weight:inherit">POSTS AND TELE-COMMUNICATION DIVISION</th><td style="text-align:center">IX</td><td style="text-align:center">3</td><td style="text-align:center"></td></tr>
+<tr><td>103.</td><th scope="row" style="font-weight:inherit">Directorate General, Bangladesh Post Office</th><td style="text-align:center">IX</td><td style="text-align:center">3</td><td style="text-align:center">I</td></tr>
+<tr><td>104.</td><th scope="row" style="font-weight:inherit">Bangladesh T&amp;T Board</th><td style="text-align:center">IX</td><td style="text-align:center">3</td><td style="text-align:center">II</td></tr>
+<tr class="table-active" style="font-weight: bold"><td></td><th scope="row" style="font-weight:inherit">MINISTRY OF LOCAL GOVERNMENT, RURAL DEVELOPMENT AND CO-OPERATIVES.</th><td style="text-align:center">X</td><td style="text-align:center"></td><td style="text-align:center"></td></tr>
+<tr class="table-active" style="font-weight: bold"><td></td><th scope="row" style="font-weight:inherit">LOCAL GOVERNMENT DIVISION</th><td style="text-align:center">X</td><td style="text-align:center">1</td><td style="text-align:center"></td></tr>
+<tr><td>105.</td><th scope="row" style="font-weight:inherit">Department of Public Health Engineering.</th><td style="text-align:center">X</td><td style="text-align:center">1</td><td style="text-align:center">I</td></tr>
+<tr><td>106.</td><th scope="row" style="font-weight:inherit">Environment Polution Control</th><td style="text-align:center">II</td><td style="text-align:center">4</td><td style="text-align:center">I</td></tr>
+<tr class="table-active" style="font-weight: bold"><td></td><th scope="row" style="font-weight:inherit">RURAL DEVELOPMENT AND COOPERATIVES DIVISION</th><td style="text-align:center">X</td><td style="text-align:center">2</td><td style="text-align:center"></td></tr>
+<tr><td>107.</td><th scope="row" style="font-weight:inherit">Department of Co-operatives</th><td style="text-align:center">X</td><td style="text-align:center">2</td><td style="text-align:center">I</td></tr>
+<tr class="table-active" style="font-weight: bold"><td></td><th scope="row" style="font-weight:inherit">RELIGIOUS AFFAIRS DIVISION</th><td style="text-align:center">XIV</td><td style="text-align:center">2</td><td style="text-align:center"></td></tr>
+<tr><td>108.</td><th scope="row" style="font-weight:inherit">Port Hajj Office, Chittagong</th><td style="text-align:center">XIV</td><td style="text-align:center">2</td><td style="text-align:center">I</td></tr>
+<tr><td>109.</td><th scope="row" style="font-weight:inherit">Hajj Wing, Jeddah</th><td style="text-align:center">XIV</td><td style="text-align:center">2</td><td style="text-align:center">II</td></tr>
+<tr class="table-active" style="font-weight: bold"><td></td><th scope="row" style="font-weight:inherit">MINISTRY OF LAW AND LAND REFORMS</th><td style="text-align:center">XI</td><td style="text-align:center"></td><td style="text-align:center"></td></tr>
+<tr class="table-active" style="font-weight: bold"><td></td><th scope="row" style="font-weight:inherit">LAW AND PARLIAMENTARY AFFAIRS DIVISION</th><td style="text-align:center">XI</td><td style="text-align:center">1</td><td style="text-align:center"></td></tr>
+<tr><td>110.</td><th scope="row" style="font-weight:inherit">Registration Directorate</th><td style="text-align:center">XI</td><td style="text-align:center">1</td><td style="text-align:center">III</td></tr>
+<tr><td>111.</td><th scope="row" style="font-weight:inherit">Judges Court of Bangladesh</th><td style="text-align:center">XI</td><td style="text-align:center">1</td><td style="text-align:center">V</td></tr>
+<tr><td>112.</td><th scope="row" style="font-weight:inherit">Office of the Official Receiver and Official Trustee, Supreme Court.</th><td style="text-align:center">XI</td><td style="text-align:center">1</td><td style="text-align:center">IV</td></tr>
+<tr><td>113.</td><th scope="row" style="font-weight:inherit">Appellate Tribunals, Dhaka and Chittagong</th><td style="text-align:center">XI</td><td style="text-align:center">1</td><td style="text-align:center">VI</td></tr>
+<tr><td>114.</td><th scope="row" style="font-weight:inherit">Administrative Appellate Tribunal</th><td style="text-align:center">XI</td><td style="text-align:center">1</td><td style="text-align:center">VIII</td></tr>
+<tr><td>115.</td><th scope="row" style="font-weight:inherit">Administrative Tribunal, Dhaka</th><td style="text-align:center">XI</td><td style="text-align:center">1</td><td style="text-align:center">VII</td></tr>
+<tr class="table-active" style="font-weight: bold"><td></td><th scope="row" style="font-weight:inherit">LAND ADMINISTRATION AND LAND REFORMS DIVISION</th><td style="text-align:center">XI</td><td style="text-align:center">2</td><td style="text-align:center"></td></tr>
+<tr><td>116.</td><th scope="row" style="font-weight:inherit">Directorate of Land Records and Surveys</th><td style="text-align:center">XI</td><td style="text-align:center">2</td><td style="text-align:center">II</td></tr>
+</tbody>
+</table>
+</div>
+```
+
+## Page 265
+
+```{=html}
+<div style="overflow-x:auto;max-width:100%">
+<table class="table table-sm table-bordered" style="min-width:520px;line-height:1.4">
+<thead>
+<tr><th scope="col"></th><th scope="col"></th><th scope="col">Volume</th><th scope="col">Part</th><th scope="col">Chapter</th></tr>
+</thead>
+<tbody>
+<tr><td>117.</td><th scope="row" style="font-weight:inherit">Board of Land Administration</th><td style="text-align:center">XI</td><td style="text-align:center">2</td><td style="text-align:center">I</td></tr>
+<tr><td>118.</td><th scope="row" style="font-weight:inherit">Office of the Controller of Accounts (Revenue)</th><td style="text-align:center">XI</td><td style="text-align:center">2</td><td style="text-align:center">II</td></tr>
+<tr class="table-active" style="font-weight: bold"><td></td><th scope="row" style="font-weight:inherit">MINISTRY OF ENERGY AND MINERAL RESOURCES</th><td style="text-align:center">XII</td><td style="text-align:center"></td><td style="text-align:center"></td></tr>
+<tr class="table-active" style="font-weight: bold"><td></td><th scope="row" style="font-weight:inherit">ENERGY DIVISION</th><td style="text-align:center">XII</td><td style="text-align:center">1</td><td style="text-align:center"></td></tr>
+<tr><td>119.</td><th scope="row" style="font-weight:inherit">Office of the Electrical Adviser and Chief Electric Inspector.</th><td style="text-align:center">XII</td><td style="text-align:center">1</td><td style="text-align:center">I</td></tr>
+<tr class="table-active" style="font-weight: bold"><td></td><th scope="row" style="font-weight:inherit">PETROLEUM AND MINERAL RESOURCES DIVISION</th><td style="text-align:center">XII</td><td style="text-align:center">2</td><td style="text-align:center"></td></tr>
+<tr><td>120.</td><th scope="row" style="font-weight:inherit">Geological Survey of Bangladesh</th><td style="text-align:center">XII</td><td style="text-align:center">2</td><td style="text-align:center">I</td></tr>
+<tr><td>121.</td><th scope="row" style="font-weight:inherit">Bureau of Mineral Development</th><td style="text-align:center">XII</td><td style="text-align:center">2</td><td style="text-align:center">II</td></tr>
+<tr><td>122.</td><th scope="row" style="font-weight:inherit">Department of Explosives</th><td style="text-align:center">XII</td><td style="text-align:center">2</td><td style="text-align:center">III</td></tr>
+<tr class="table-active" style="font-weight: bold"><td></td><th scope="row" style="font-weight:inherit">MINISTRY OF INDUSTRIES AND COMMERCE</th><td style="text-align:center">XIII</td><td style="text-align:center"></td><td style="text-align:center"></td></tr>
+<tr class="table-active" style="font-weight: bold"><td></td><th scope="row" style="font-weight:inherit">COMMERCE DIVISION</th><td style="text-align:center">XIII</td><td style="text-align:center">1</td><td style="text-align:center"></td></tr>
+<tr><td>123.</td><th scope="row" style="font-weight:inherit">Department of Supply and Inspection</th><td style="text-align:center">XIII</td><td style="text-align:center">1</td><td style="text-align:center">I</td></tr>
+<tr><td>124.</td><th scope="row" style="font-weight:inherit">Office of the Chief Controller of Imports and Exports.</th><td style="text-align:center">XIII</td><td style="text-align:center">1</td><td style="text-align:center">IV</td></tr>
+<tr><td>125.</td><th scope="row" style="font-weight:inherit">Directorate of Coal</th><td style="text-align:center">XIII</td><td style="text-align:center">1</td><td style="text-align:center">VII</td></tr>
+<tr><td>126.</td><th scope="row" style="font-weight:inherit">Department of Agricultural Marketing and Grading.</th><td style="text-align:center">XIII</td><td style="text-align:center">1</td><td style="text-align:center">VI</td></tr>
+<tr><td>127.</td><th scope="row" style="font-weight:inherit">The Patent Office</th><td style="text-align:center">XIII</td><td style="text-align:center">1</td><td style="text-align:center">VIII</td></tr>
+<tr><td>128.</td><th scope="row" style="font-weight:inherit">Department of Insurance</th><td style="text-align:center">XIII</td><td style="text-align:center">1</td><td style="text-align:center">II</td></tr>
+<tr><td>129.</td><th scope="row" style="font-weight:inherit">Directorate of Prices and Market Intelligence</th><td style="text-align:center">XIII</td><td style="text-align:center">1</td><td style="text-align:center">III</td></tr>
+<tr><td>130.</td><th scope="row" style="font-weight:inherit">Registrar of Joint Stock Companies and Firms.</th><td style="text-align:center">XIII</td><td style="text-align:center">1</td><td style="text-align:center">X</td></tr>
+<tr><td>131.</td><th scope="row" style="font-weight:inherit">Office of the Registrar of Trade Marks</th><td style="text-align:center">XIII</td><td style="text-align:center">1</td><td style="text-align:center">IX</td></tr>
+<tr><td>132.</td><th scope="row" style="font-weight:inherit">Department of Special Properties</th><td style="text-align:center">XIII</td><td style="text-align:center">1</td><td style="text-align:center">XI</td></tr>
+<tr class="table-active" style="font-weight: bold"><td></td><th scope="row" style="font-weight:inherit">INDUSTRIES DIVISION</th><td style="text-align:center">XIII</td><td style="text-align:center">2</td><td style="text-align:center"></td></tr>
+<tr><td>133.</td><th scope="row" style="font-weight:inherit">Department of Textiles</th><td style="text-align:center">XIII</td><td style="text-align:center">2</td><td style="text-align:center">II</td></tr>
+<tr><td>134.</td><th scope="row" style="font-weight:inherit">Department of Industries</th><td style="text-align:center">XIII</td><td style="text-align:center">2</td><td style="text-align:center">I</td></tr>
+<tr><td>135.</td><th scope="row" style="font-weight:inherit">Office of the Chief Inspector of Boilers</th><td style="text-align:center">XIII</td><td style="text-align:center">2</td><td style="text-align:center">III</td></tr>
+<tr><td>136.</td><th scope="row" style="font-weight:inherit">Central Testing Laboratories</th><td style="text-align:center">II</td><td style="text-align:center">3</td><td style="text-align:center">II</td></tr>
+<tr class="table-active" style="font-weight: bold"><td></td><th scope="row" style="font-weight:inherit">JUTE DIVISION</th><td style="text-align:center">XIII</td><td style="text-align:center">3</td><td style="text-align:center"></td></tr>
+<tr><td>137.</td><th scope="row" style="font-weight:inherit">Directorate of Jute</th><td style="text-align:center">XIII</td><td style="text-align:center">3</td><td style="text-align:center">I</td></tr>
+<tr><td>138.</td><th scope="row" style="font-weight:inherit">Directorate for Inspection for Jute Goods</th><td style="text-align:center">XIII</td><td style="text-align:center">3</td><td style="text-align:center">II</td></tr>
+</tbody>
+</table>
+</div>
+```
+
+## Page 266
+
+```{=html}
+<div style="overflow-x:auto;max-width:100%">
+<table class="table table-sm table-bordered" style="min-width:520px;line-height:1.4">
+<thead>
+<tr><th scope="col"></th><th scope="col"></th><th scope="col">Volume</th><th scope="col">Part</th><th scope="col">Chapter</th></tr>
+</thead>
+<tbody>
+<tr class="table-active" style="font-weight: bold"><td></td><th scope="row" style="font-weight:inherit">MINISTRY OF EDUCATION</th><td style="text-align:center">XIV</td><td style="text-align:center"></td><td style="text-align:center"></td></tr>
+<tr class="table-active" style="font-weight: bold"><td></td><th scope="row" style="font-weight:inherit">EDUCATION DIVISION</th><td style="text-align:center">XIV</td><td style="text-align:center">1</td><td style="text-align:center"></td></tr>
+<tr><td>139.</td><th scope="row" style="font-weight:inherit">Directorate General of Secondary and Higher Education.</th><td style="text-align:center">XIV</td><td style="text-align:center">1</td><td style="text-align:center">I</td></tr>
+<tr><td>140.</td><th scope="row" style="font-weight:inherit">Directorate General of Technical Education</th><td style="text-align:center">XIV</td><td style="text-align:center">1</td><td style="text-align:center">III</td></tr>
+<tr><td>141.</td><th scope="row" style="font-weight:inherit">Directorate General of Primary Education</th><td style="text-align:center">XIV</td><td style="text-align:center">1</td><td style="text-align:center">II</td></tr>
+<tr><td>142.</td><th scope="row" style="font-weight:inherit">Bangladesh Bureau of Educational Information and Statistics.</th><td style="text-align:center">XIV</td><td style="text-align:center">1</td><td style="text-align:center">IV</td></tr>
+<tr><td>143.</td><th scope="row" style="font-weight:inherit">Directorate of Inspection and Audit</th><td style="text-align:center">XIV</td><td style="text-align:center">1</td><td style="text-align:center">V</td></tr>
+<tr><td>144.</td><th scope="row" style="font-weight:inherit">National Institute of Educational, Administration, Extension and Research (NIEAER).</th><td style="text-align:center">XIV</td><td style="text-align:center">1</td><td style="text-align:center">VI</td></tr>
+<tr class="table-active" style="font-weight: bold"><td></td><th scope="row" style="font-weight:inherit">SPORTS AND CULTURE DIVISION</th><td style="text-align:center">XIV</td><td style="text-align:center">3</td><td style="text-align:center"></td></tr>
+<tr><td>145.</td><th scope="row" style="font-weight:inherit">Directorate of Archaeology &amp; Museum</th><td style="text-align:center">XIV</td><td style="text-align:center">3</td><td style="text-align:center">I</td></tr>
+<tr><td>146.</td><th scope="row" style="font-weight:inherit">Directorte of Archives and Libraries</th><td style="text-align:center">XIV</td><td style="text-align:center">3</td><td style="text-align:center">II</td></tr>
+<tr><td>147.</td><th scope="row" style="font-weight:inherit">Directorate of Sports</th><td style="text-align:center">XIV</td><td style="text-align:center">3</td><td style="text-align:center">III</td></tr>
+<tr><td>148.</td><th scope="row" style="font-weight:inherit">Copyright Office</th><td style="text-align:center">XIV</td><td style="text-align:center">3</td><td style="text-align:center">IV</td></tr>
+<tr><td>149.</td><th scope="row" style="font-weight:inherit">Department of Public Library</th><td style="text-align:center">XIV</td><td style="text-align:center">3</td><td style="text-align:center">VI</td></tr>
+<tr class="table-active" style="font-weight: bold"><td></td><th scope="row" style="font-weight:inherit">MINISTRY OF WORKS</th><td style="text-align:center">XV</td><td style="text-align:center"></td><td style="text-align:center"></td></tr>
+<tr><td>150.</td><th scope="row" style="font-weight:inherit">Public Works Department</th><td style="text-align:center">XV</td><td style="text-align:center"></td><td style="text-align:center">I</td></tr>
+<tr><td>151.</td><th scope="row" style="font-weight:inherit">Directorate of Housing and Settlement</th><td style="text-align:center">XV</td><td style="text-align:center"></td><td style="text-align:center">III</td></tr>
+<tr><td>152.</td><th scope="row" style="font-weight:inherit">Department of Architecture</th><td style="text-align:center">XV</td><td style="text-align:center"></td><td style="text-align:center">IV</td></tr>
+<tr><td>153.</td><th scope="row" style="font-weight:inherit">Directorate of Internal Audit</th><td style="text-align:center">XV</td><td style="text-align:center"></td><td style="text-align:center">II</td></tr>
+<tr><td>154.</td><th scope="row" style="font-weight:inherit">Directorate of Government Accommodation.</th><td style="text-align:center">XV</td><td style="text-align:center"></td><td style="text-align:center">V</td></tr>
+<tr><td>155.</td><th scope="row" style="font-weight:inherit">Office of the Deputy Commissioner, Settlement</th><td style="text-align:center">XV</td><td style="text-align:center"></td><td style="text-align:center">VII</td></tr>
+<tr><td>156.</td><th scope="row" style="font-weight:inherit">Urban Development Directorate</th><td style="text-align:center">XV</td><td style="text-align:center"></td><td style="text-align:center">VI</td></tr>
+<tr class="table-active" style="font-weight: bold"><td></td><th scope="row" style="font-weight:inherit">MINISTRY OF INFORMATION</th><td style="text-align:center">XVI</td><td style="text-align:center"></td><td style="text-align:center"></td></tr>
+<tr><td>157.</td><th scope="row" style="font-weight:inherit">Press Information Department</th><td style="text-align:center">XVI</td><td style="text-align:center"></td><td style="text-align:center">III</td></tr>
+<tr><td>158.</td><th scope="row" style="font-weight:inherit">National Broadcasting Authority</th><td style="text-align:center">XVI</td><td style="text-align:center"></td><td style="text-align:center">I</td></tr>
+<tr><td>159.</td><th scope="row" style="font-weight:inherit">Bangladesh Film Censor Board</th><td style="text-align:center">XVI</td><td style="text-align:center"></td><td style="text-align:center">VII</td></tr>
+<tr><td>160.</td><th scope="row" style="font-weight:inherit">Department of Mass Communication</th><td style="text-align:center">XVI</td><td style="text-align:center"></td><td style="text-align:center">IV</td></tr>
+<tr><td>161.</td><th scope="row" style="font-weight:inherit">Department of Films &amp; Publications</th><td style="text-align:center">XVI</td><td style="text-align:center"></td><td style="text-align:center">V</td></tr>
+<tr><td>162.</td><th scope="row" style="font-weight:inherit">Bangladesh Film Archive</th><td style="text-align:center">XVI</td><td style="text-align:center"></td><td style="text-align:center">IX</td></tr>
+<tr class="table-active" style="font-weight: bold"><td></td><th scope="row" style="font-weight:inherit">MINISTRY OF HEALTH AND POPULATION CONTROL</th><td style="text-align:center">XVII</td><td style="text-align:center"></td><td style="text-align:center"></td></tr>
+<tr><td>163.</td><th scope="row" style="font-weight:inherit">Directorate General of Health Services</th><td style="text-align:center">XVII</td><td style="text-align:center">1</td><td style="text-align:center">I</td></tr>
+</tbody>
+</table>
+</div>
+```
+
+## Page 267
+
+```{=html}
+<div style="overflow-x:auto;max-width:100%">
+<table class="table table-sm table-bordered" style="min-width:520px;line-height:1.4">
+<thead>
+<tr><th scope="col"></th><th scope="col"></th><th scope="col">Volume</th><th scope="col">Part</th><th scope="col">Chapter</th></tr>
+</thead>
+<tbody>
+<tr><td>164.</td><th scope="row" style="font-weight:inherit">Institute of Post-Graduate Medicine and Research.</th><td style="text-align:center">XVII</td><td style="text-align:center">1</td><td style="text-align:center">II</td></tr>
+<tr><td>165.</td><th scope="row" style="font-weight:inherit">Institute of Public Health</th><td style="text-align:center">XVII</td><td style="text-align:center">1</td><td style="text-align:center">III</td></tr>
+<tr><td>166.</td><th scope="row" style="font-weight:inherit">Institute of Diseases of the Chest and Hospital</th><td style="text-align:center">XVII</td><td style="text-align:center">1</td><td style="text-align:center">IV</td></tr>
+<tr><td>167.</td><th scope="row" style="font-weight:inherit">Institute of Cardiovascular Diseases</th><td style="text-align:center">XVII</td><td style="text-align:center">1</td><td style="text-align:center">V</td></tr>
+<tr><td>168.</td><th scope="row" style="font-weight:inherit">Institute of Opthalmology</th><td style="text-align:center">XVII</td><td style="text-align:center">1</td><td style="text-align:center">VI</td></tr>
+<tr><td>169.</td><th scope="row" style="font-weight:inherit">Rehabilitation Institute and Hospital for the Disabled.</th><td style="text-align:center">XVII</td><td style="text-align:center">1</td><td style="text-align:center">VII</td></tr>
+<tr><td>170.</td><th scope="row" style="font-weight:inherit">Institute of Preventive and Social Medicine.</th><td style="text-align:center">XVII</td><td style="text-align:center">1</td><td style="text-align:center">VIII</td></tr>
+<tr><td>171.</td><th scope="row" style="font-weight:inherit">Institute of Public Health Nutrition, Dietetics and Food Science.</th><td style="text-align:center">XVII</td><td style="text-align:center">1</td><td style="text-align:center">IX</td></tr>
+<tr><td>172.</td><th scope="row" style="font-weight:inherit">Directorate General of Population Control</th><td style="text-align:center">XVII</td><td style="text-align:center">2</td><td style="text-align:center">I</td></tr>
+<tr class="table-active" style="font-weight: bold"><td></td><th scope="row" style="font-weight:inherit">MINISTRY OF SOCIAL WELFARE AND WOMEN&#x27;S AFFAIRS</th><td style="text-align:center">XVIII</td><td style="text-align:center"></td><td style="text-align:center"></td></tr>
+<tr><td>173.</td><th scope="row" style="font-weight:inherit">Department of Social Services</th><td style="text-align:center">XVIII</td><td style="text-align:center"></td><td style="text-align:center">I</td></tr>
+<tr><td>174.</td><th scope="row" style="font-weight:inherit">Department of Women&#x27;s Affairs</th><td style="text-align:center">XVIII</td><td style="text-align:center"></td><td style="text-align:center">II</td></tr>
+<tr class="table-active" style="font-weight: bold"><td></td><th scope="row" style="font-weight:inherit">MINISTRY OF LABOUR AND MANPOWER</th><td style="text-align:center">XIX</td><td style="text-align:center"></td><td style="text-align:center"></td></tr>
+<tr class="table-active" style="font-weight: bold"><td></td><th scope="row" style="font-weight:inherit">LABOUR AND MANPOWER DIVISION</th><td style="text-align:center">XIX</td><td style="text-align:center">1</td><td style="text-align:center"></td></tr>
+<tr><td>175.</td><th scope="row" style="font-weight:inherit">Department of Labour</th><td style="text-align:center">XIX</td><td style="text-align:center">1</td><td style="text-align:center">I</td></tr>
+<tr><td>176.</td><th scope="row" style="font-weight:inherit">Department of Inspection for Factories and Establishments.</th><td style="text-align:center">XIX</td><td style="text-align:center">1</td><td style="text-align:center">II</td></tr>
+<tr><td>177.</td><th scope="row" style="font-weight:inherit">Minimum Wages Board</th><td style="text-align:center">XIX</td><td style="text-align:center">1</td><td style="text-align:center">III</td></tr>
+<tr><td>178.</td><th scope="row" style="font-weight:inherit">Labour Appellate Tribunal and the Labour Courts</th><td style="text-align:center">XIX</td><td style="text-align:center">1</td><td style="text-align:center">IV</td></tr>
+<tr><td>179.</td><th scope="row" style="font-weight:inherit">Directorate of Seamen and Emigration Welfare</th><td style="text-align:center">XIX</td><td style="text-align:center">1</td><td style="text-align:center">V</td></tr>
+<tr><td>180.</td><th scope="row" style="font-weight:inherit">Bureau of Manpower Employment and Training</th><td style="text-align:center">XIX</td><td style="text-align:center">1</td><td style="text-align:center">VI</td></tr>
+<tr class="table-active" style="font-weight: bold"><td></td><th scope="row" style="font-weight:inherit">YOUTH DEVELOPMENT DIVISION</th><td style="text-align:center">XIX</td><td style="text-align:center">2</td><td style="text-align:center"></td></tr>
+<tr><td>181.</td><th scope="row" style="font-weight:inherit">Department of Youth Development</th><td style="text-align:center">XIX</td><td style="text-align:center">2</td><td style="text-align:center">I</td></tr>
+</tbody>
+</table>
+</div>
+```
+
+**Note:**
+
+1. Volume refers to Ministry.
+2. Part refers to Division.
+3. Chapter refers to Departments/Directorates/Subordinate offices.
+
+---
+
+Printed at the Bangladesh Government Press, Dhaka.
+
+Price:  
+Bangladesh Taka 280·00 only  
+U S dollar $ 12·00 only.
+
+BGP-83/84-5902A-

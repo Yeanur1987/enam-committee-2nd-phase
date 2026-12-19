@@ -9,3 +9,10 @@ Department/Directorates/Subordinate Offices
 Use the expandable contents in the left sidebar to find a ministry, division or organisation. Click an organisation name to open its scanned PDF in a new tab.
 
 [All scans and alternative photographs](front-matter.qmd#scan-access)
+
+## Annexures and Reference
+
+- [Annexure A — Letter dated 18 April 1982 (pp. 237–238)](annexure-a.qmd)
+- [Annexure B — Letter dated 12 July 1982 (pp. 239–240)](annexure-b.qmd)
+- [Annexure C — Class-wise summary of manpower (pp. 241–259)](annexure-c.qmd)
+- [Reference (pp. 260–267)](reference.qmd)

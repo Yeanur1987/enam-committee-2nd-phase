@@ -125,7 +125,7 @@ Copy to :
 
 ## CONTENTS {.unnumbered}
 
-[Digital edition: click an organisation name to open its original scanned PDF. Printed pages 237–267 have not yet been supplied.]{.scan-note}
+[Digital edition: click an organisation name to open its original scanned PDF. Annexures A–C and the Reference (printed pages 237–267) are available as searchable text.]{.scan-note}
 
 <!-- PDF page 5; printed page iii. -->
 
@@ -424,10 +424,10 @@ ix
 | *Youth Development Division* | |
 | [Department of Youth Development](pdfs/page-236.pdf){#enam-entry-236-department-of-youth-development .enam-pdf-link target="_blank" rel="noopener noreferrer"} | 236 |
 | **ANNEXURE :** | |
-| [Chief Martial Law Administrator's Secretariat letter No. 7005/1/Civ/CMLA, dated 18 April, 1982. (Annexure-A).]{#enam-entry-237-chief-martial-law-administrator-s-secretariat-letter-no-7005-1-civ-cmla-dated-18-april-1982-annexure-a} | 237—238 [Scan unavailable]{.scan-unavailable} |
-| [Chief Martial Law Administrator's Secretariat letter No. 7002/1/ Civ/1, dated 12th July, 1982. (Annexure-B).]{#enam-entry-239-chief-martial-law-administrator-s-secretariat-letter-no-7002-1-civ-1-dated-12th-july-1982-annexure-b} | 239—240 [Scan unavailable]{.scan-unavailable} |
-| [Summary of Manpower—Departments/Directorates/Sub-ordinate Offices (Annexure-C).]{#enam-entry-241-summary-of-manpower-departments-directorates-sub-ordinate-offices-annexure-c} | 241—259 [Scan unavailable]{.scan-unavailable} |
-| [REFERENCE :]{#enam-entry-260-reference} | 260—267 [Scan unavailable]{.scan-unavailable} |
+| [Chief Martial Law Administrator's Secretariat letter No. 7005/1/Civ/CMLA, dated 18 April, 1982. (Annexure-A).](annexure-a.qmd){#enam-entry-237-chief-martial-law-administrator-s-secretariat-letter-no-7005-1-civ-cmla-dated-18-april-1982-annexure-a} | 237—238 |
+| [Chief Martial Law Administrator's Secretariat letter No. 7002/1/ Civ/1, dated 12th July, 1982. (Annexure-B).](annexure-b.qmd){#enam-entry-239-chief-martial-law-administrator-s-secretariat-letter-no-7002-1-civ-1-dated-12th-july-1982-annexure-b} | 239—240 |
+| [Summary of Manpower—Departments/Directorates/Sub-ordinate Offices (Annexure-C).](annexure-c.qmd){#enam-entry-241-summary-of-manpower-departments-directorates-sub-ordinate-offices-annexure-c} | 241—259 |
+| [REFERENCE :](reference.qmd){#enam-entry-260-reference} | 260—267 |
 
 ## Original scans {.unnumbered #scan-access}
 

@@ -4,6 +4,10 @@ project:
   render:
     - index.qmd
     - front-matter.qmd
+    - annexure-a.qmd
+    - annexure-b.qmd
+    - annexure-c.qmd
+    - reference.qmd
   resources:
     - "pdfs/**"
 
@@ -23,13 +27,12 @@ book:
   chapters:
     - index.qmd
     - front-matter.qmd
-    # Add the remaining chapter .qmd files here as they are created.
-
-  # appendices:
-  #   - annexure-a.qmd
-  #   - annexure-b.qmd
-  #   - annexure-c.qmd
-  #   - reference.qmd
+    - part: "Annexures and Reference"
+      chapters:
+        - annexure-a.qmd
+        - annexure-b.qmd
+        - annexure-c.qmd
+        - reference.qmd
 
 lang: en
 
