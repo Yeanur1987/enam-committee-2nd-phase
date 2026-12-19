@@ -3,6 +3,10 @@ title: "Annexure C"
 number-sections: false
 ---
 
+::: {.word-download}
+[Download editable Word file (.docx)](downloads/annexure-c.docx){.btn .btn-outline-primary .btn-sm download="annexure-c.docx"}
+:::
+
 <!-- Original printed page 241 -->
 
 ## CLASS-WISE SUMMARY OF MANPOWER

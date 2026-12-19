@@ -10,6 +10,7 @@ project:
     - reference.qmd
   resources:
     - "pdfs/**"
+    - "downloads/*.docx"
 
 book:
   title: "Table of Organisation and Equipment — 2nd Phase"

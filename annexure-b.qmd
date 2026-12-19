@@ -3,6 +3,10 @@ title: "Annexure B"
 number-sections: false
 ---
 
+::: {.word-download}
+[Download editable Word file (.docx)](downloads/annexure-b.docx){.btn .btn-outline-primary .btn-sm download="annexure-b.docx"}
+:::
+
 <!-- Original printed page 239 -->
 
 **IMMEDIATE**

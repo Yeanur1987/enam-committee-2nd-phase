@@ -12,7 +12,7 @@ Use the expandable contents in the left sidebar to find a ministry, division or 
 
 ## Annexures and Reference
 
-- [Annexure A — Letter dated 18 April 1982 (pp. 237–238)](annexure-a.qmd)
-- [Annexure B — Letter dated 12 July 1982 (pp. 239–240)](annexure-b.qmd)
-- [Annexure C — Class-wise summary of manpower (pp. 241–259)](annexure-c.qmd)
-- [Reference (pp. 260–267)](reference.qmd)
+- [Annexure A — Letter dated 18 April 1982 (pp. 237–238)](annexure-a.qmd) — [Word](downloads/annexure-a.docx){download="annexure-a.docx"}
+- [Annexure B — Letter dated 12 July 1982 (pp. 239–240)](annexure-b.qmd) — [Word](downloads/annexure-b.docx){download="annexure-b.docx"}
+- [Annexure C — Class-wise summary of manpower (pp. 241–259)](annexure-c.qmd) — [Word](downloads/annexure-c.docx){download="annexure-c.docx"}
+- [Reference (pp. 260–267)](reference.qmd) — [Word](downloads/reference.docx){download="reference.docx"}

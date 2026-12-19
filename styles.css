@@ -63,3 +63,7 @@ main div[style*="overflow-x:auto"] td[style*="text-align:right"] {
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
 }
+
+/* Editable annexure source downloads */
+.word-download { margin: .4rem 0 1.5rem; }
+.word-download a { text-decoration: none; font-family: system-ui, -apple-system, sans-serif; }

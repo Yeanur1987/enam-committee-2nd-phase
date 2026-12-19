@@ -3,6 +3,10 @@ title: "Reference"
 number-sections: false
 ---
 
+::: {.word-download}
+[Download editable Word file (.docx)](downloads/reference.docx){.btn .btn-outline-primary .btn-sm download="reference.docx"}
+:::
+
 ## Page 260
 
 ```{=html}
