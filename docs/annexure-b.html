@@ -481,6 +481,13 @@ MAJOR GENERAL<br>
 </template>
 <script>
 (function() {
+  // Remove ChatGPT's referral tag from the address bar without reloading.
+  // Other query parameters and in-page anchors remain untouched.
+  const url = new URL(window.location.href);
+  if (url.searchParams.getAll('utm_source').includes('chatgpt.com')) {
+    url.searchParams.delete('utm_source', 'chatgpt.com');
+    window.history.replaceState(window.history.state, '', url.pathname + url.search + url.hash);
+  }
   function mountContents() {
     const sidebar = document.querySelector('#quarto-sidebar .sidebar-menu-container');
     const template = document.getElementById('enam-contents-template');
